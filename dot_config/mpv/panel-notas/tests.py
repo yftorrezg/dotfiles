@@ -2,7 +2,7 @@
 """Pruebas del panel de notas:  python3 tests.py   (usan carpetas temporales; no tocan tus notas)."""
 import sys
 sys.dont_write_bytecode = True
-import atexit, datetime, os, shutil, sys, tempfile, unittest
+import atexit, datetime, os, shutil, socket, sys, tempfile, threading, unittest
 
 TMP = tempfile.mkdtemp(prefix="notas-test-")
 atexit.register(shutil.rmtree, TMP, ignore_errors=True)
@@ -13,6 +13,67 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import servidor as S  # noqa: E402
 
 os.makedirs(S.RAIZ, exist_ok=True)
+
+
+class Ipc(unittest.TestCase):
+    def setUp(self):
+        S._ipc_retry_after = 0
+
+    def tearDown(self):
+        S._ipc_retry_after = 0
+
+    def test_fragmented_response(self):
+        path = os.path.join(TMP, "ipc-response.sock")
+        listener = socket.socket(socket.AF_UNIX)
+        listener.bind(path)
+        listener.listen()
+        listener.settimeout(3)
+        def serve():
+            conn, _ = listener.accept()
+            with conn:
+                conn.recv(4096)
+                conn.sendall(b'{"event":"test"}\n{"request_id":77,')
+                conn.sendall(b'"error":"success","data":false}\n')
+        thread = threading.Thread(target=serve)
+        old_socket = S.SOCK
+        S.SOCK = path
+        try:
+            thread.start()
+            self.assertIs(S.ipc("get_property", "pause"), False)
+        finally:
+            S.SOCK = old_socket
+            thread.join()
+            listener.close()
+            os.unlink(path)
+
+    def test_unresponsive_player_does_not_receive_repeated_connections(self):
+        path = os.path.join(TMP, "ipc-test.sock")
+        listener = socket.socket(socket.AF_UNIX)
+        listener.bind(path)
+        listener.listen()
+        listener.settimeout(2)
+        accepted = []
+        def serve():
+            conn, _ = listener.accept()
+            accepted.append(conn)
+            conn.recv(4096)
+        thread = threading.Thread(target=serve)
+        old_socket = S.SOCK
+        S.SOCK = path
+        try:
+            thread.start()
+            self.assertIsNone(S.ipc("get_property", "path"))
+            self.assertIsNone(S.ipc("get_property", "path"))
+            listener.settimeout(0.1)
+            with self.assertRaises(TimeoutError):
+                listener.accept()
+        finally:
+            S.SOCK = old_socket
+            thread.join()
+            for conn in accepted:
+                conn.close()
+            listener.close()
+            os.unlink(path)
 
 
 def foto(nombre="x.jpg"):
@@ -226,6 +287,9 @@ class ApuntesYCapturasDelCurso(unittest.TestCase):
         raiz = self.curso([(v, 1)])
         self.hacer(raiz, v, (1, 5, 9))
         ruta = os.path.join(raiz, v)
+        old_playlist, old_ipc = S.lista_reproduccion, S.ipc
+        self.addCleanup(setattr, S, "lista_reproduccion", old_playlist)
+        self.addCleanup(setattr, S, "ipc", old_ipc)
         S.lista_reproduccion = lambda: [{"i": 0, "nombre": "x", "ruta": ruta, "actual": True, "dur": 0}]
         S.ipc = lambda *a, **k: 5 * 60
         d = S.capturas_de(0, "clave", 5 * 60)

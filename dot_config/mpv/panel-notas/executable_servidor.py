@@ -353,31 +353,44 @@ def listar_videos():
 
 
 # ---------- mpv (IPC) ----------
+_ipc_lock = threading.Lock()
+_ipc_retry_after = 0.0
+
+
 def ipc(*cmd):
     """Manda un comando a mpv; devuelve 'data' o None si mpv no responde."""
-    try:
-        s = socket.socket(socket.AF_UNIX)
-        s.settimeout(1.5)
-        s.connect(SOCK)
-        s.sendall((json.dumps({"command": list(cmd), "request_id": 77}) + "\n").encode())
-        buf = b""
-        while True:
-            chunk = s.recv(65536)
-            if not chunk:
-                return None
-            buf += chunk
-            for linea in buf.split(b"\n"):
-                try:
-                    r = json.loads(linea)
-                except ValueError:
-                    continue
-                if r.get("request_id") == 77:
-                    s.close()
-                    if r.get("error") != "success":
-                        return None
-                    return True if r.get("data") is None else r["data"]  # comandos como seek no devuelven dato
-    except OSError:
+    global _ipc_retry_after
+    if not _ipc_lock.acquire(timeout=2):
         return None
+    try:
+        if time.monotonic() < _ipc_retry_after:
+            return None
+        try:
+            with socket.socket(socket.AF_UNIX) as s:
+                s.settimeout(1.5)
+                s.connect(SOCK)
+                s.sendall((json.dumps({"command": list(cmd), "request_id": 77}) + "\n").encode())
+                buf = b""
+                while True:
+                    chunk = s.recv(65536)
+                    if not chunk:
+                        raise ConnectionError("mpv cerró la conexión")
+                    buf += chunk
+                    while b"\n" in buf:
+                        linea, buf = buf.split(b"\n", 1)
+                        try:
+                            r = json.loads(linea)
+                        except ValueError:
+                            continue
+                        if r.get("request_id") == 77:
+                            if r.get("error") != "success":
+                                return None
+                            return True if r.get("data") is None else r["data"]
+        except OSError:
+            _ipc_retry_after = time.monotonic() + 10
+            return None
+    finally:
+        _ipc_lock.release()
 
 
 def video_actual():
