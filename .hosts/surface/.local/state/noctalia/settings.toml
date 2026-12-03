@@ -54,7 +54,7 @@ source = "custom"
 path = "/usr/share/noctalia/assets/noctalia-wallpaper.png"
 
 [wallpaper.last]
-path = "/home/yafer/Imágenes/Wallpapers/Oscuros/cyberpunk-sakura.jpg"
+path = "/home/yafer/Imágenes/Wallpapers/Oscuros/anime-cielo-estrellas.png"
 
 [wallpaper.monitors.eDP-1]
-path = "/home/yafer/Imágenes/Wallpapers/Oscuros/cyberpunk-sakura.jpg"
+path = "/home/yafer/Imágenes/Wallpapers/Oscuros/anime-cielo-estrellas.png"
