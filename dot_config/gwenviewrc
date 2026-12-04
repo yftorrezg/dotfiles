@@ -12,26 +12,26 @@ ThumbnailSplitterSizes=764,220
 MenuBar=Disabled
 
 [Recent Files]
-File1[$e]=zip:///home/yafer/GoogleDrive/Uni/Base3/final/Final-Torrez-Yamil-y-Duran-Jose.zip/capturas/cap07_errores_negocio.png
-File10[$e]=zip:///home/yafer/GoogleDrive/Uni/Base3/final/Final-Torrez-Yamil-y-Duran-Jose.zip/diagramas/02_componentes_dependencias.png
-File2[$e]=zip:///home/yafer/GoogleDrive/Uni/Base3/final/Final-Torrez-Yamil-y-Duran-Jose.zip/capturas/cap08_bitacora.png
-File3[$e]=zip:///home/yafer/GoogleDrive/Uni/Base3/final/Final-Torrez-Yamil-y-Duran-Jose.zip/capturas/cap09_estado_hist.png
-File4[$e]=zip:///home/yafer/GoogleDrive/Uni/Base3/final/Final-Torrez-Yamil-y-Duran-Jose.zip/capturas/cap10_reporte_financiero.png
-File5[$e]=zip:///home/yafer/GoogleDrive/Uni/Base3/final/Final-Torrez-Yamil-y-Duran-Jose.zip/capturas/cap11_precio_scd2.png
-File6[$e]=zip:///home/yafer/GoogleDrive/Uni/Base3/final/Final-Torrez-Yamil-y-Duran-Jose.zip/diagramas/03_modelo_logico_extendido.png
-File7[$e]=zip:///home/yafer/GoogleDrive/Uni/Base3/final/Final-Torrez-Yamil-y-Duran-Jose.zip/diagramas/04_flujos_estados.png
-File8[$e]=zip:///home/yafer/GoogleDrive/Uni/Base3/final/Final-Torrez-Yamil-y-Duran-Jose.zip/diagramas/05_secuencia_emitir_factura.png
-File9[$e]=zip:///home/yafer/GoogleDrive/Uni/Base3/final/Final-Torrez-Yamil-y-Duran-Jose.zip/diagramas/01_arquitectura_capas.png
-Name1[$e]=cap07_errores_negocio.png
-Name10[$e]=02_componentes_dependencias.png
-Name2[$e]=cap08_bitacora.png
-Name3[$e]=cap09_estado_hist.png
-Name4[$e]=cap10_reporte_financiero.png
-Name5[$e]=cap11_precio_scd2.png
-Name6[$e]=03_modelo_logico_extendido.png
-Name7[$e]=04_flujos_estados.png
-Name8[$e]=05_secuencia_emitir_factura.png
-Name9[$e]=01_arquitectura_capas.png
+File1[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap11_precio_scd2.png
+File10[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/sqldeveloper_web/cap01_objetos_valid.png
+File2[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap12_explain_indice.png
+File3[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap13_auditoria.png
+File4[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap14_app_sin_acceso.png
+File5[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap01_objetos_valid.png
+File6[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap02_paquetes.png
+File7[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap03_errores_vacio.png
+File8[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap04_dependencias.png
+File9[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap05_subprogramas.png
+Name1[$e]=cap11_precio_scd2.png
+Name10[$e]=cap01_objetos_valid.png
+Name2[$e]=cap12_explain_indice.png
+Name3[$e]=cap13_auditoria.png
+Name4[$e]=cap14_app_sin_acceso.png
+Name5[$e]=cap01_objetos_valid.png
+Name6[$e]=cap02_paquetes.png
+Name7[$e]=cap03_errores_vacio.png
+Name8[$e]=cap04_dependencias.png
+Name9[$e]=cap05_subprogramas.png
 
 [SideBar]
 InformationSplitterSizes=219,256
