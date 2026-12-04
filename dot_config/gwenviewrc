@@ -12,26 +12,26 @@ ThumbnailSplitterSizes=764,220
 MenuBar=Disabled
 
 [Recent Files]
-File1[$e]=$HOME/Proyectos/videos-con-IA/videos/12-chatgpt-vs-gemini-36s/out/borrador3/f_0166.png
-File10[$e]=$HOME/Proyectos/videos-con-IA/videos/11-pestana-46-30s/out/f_subs.png
-File2[$e]=$HOME/Proyectos/videos-con-IA/videos/12-chatgpt-vs-gemini-36s/out/borrador3/f_0167.png
-File3[$e]=$HOME/Proyectos/videos-con-IA/videos/12-chatgpt-vs-gemini-36s/out/borrador3/f_0169.png
-File4[$e]=$HOME/Proyectos/videos-con-IA/videos/12-chatgpt-vs-gemini-36s/out/borrador3/f_0170.png
-File5[$e]=$HOME/Proyectos/videos-con-IA/videos/12-chatgpt-vs-gemini-36s/out/borrador3/f_0172.png
-File6[$e]=$HOME/Proyectos/videos-con-IA/videos/12-chatgpt-vs-gemini-36s/out/borrador3/f_0174.png
-File7[$e]=$HOME/Proyectos/videos-con-IA/videos/12-chatgpt-vs-gemini-36s/out/borrador3/f_0176.png
-File8[$e]=$HOME/Proyectos/videos-con-IA/videos/12-chatgpt-vs-gemini-36s/out/borrador3/f_0177.png
-File9[$e]=$HOME/Proyectos/videos-con-IA/videos/12-chatgpt-vs-gemini-36s/out/borrador3/f_0178.png
-Name1[$e]=f_0166.png
-Name10[$e]=f_subs.png
-Name2[$e]=f_0167.png
-Name3[$e]=f_0169.png
-Name4[$e]=f_0170.png
-Name5[$e]=f_0172.png
-Name6[$e]=f_0174.png
-Name7[$e]=f_0176.png
-Name8[$e]=f_0177.png
-Name9[$e]=f_0178.png
+File1[$e]=zip:///home/yafer/GoogleDrive/Uni/Base3/final/Final-Torrez-Yamil-y-Duran-Jose.zip/capturas/cap07_errores_negocio.png
+File10[$e]=zip:///home/yafer/GoogleDrive/Uni/Base3/final/Final-Torrez-Yamil-y-Duran-Jose.zip/diagramas/02_componentes_dependencias.png
+File2[$e]=zip:///home/yafer/GoogleDrive/Uni/Base3/final/Final-Torrez-Yamil-y-Duran-Jose.zip/capturas/cap08_bitacora.png
+File3[$e]=zip:///home/yafer/GoogleDrive/Uni/Base3/final/Final-Torrez-Yamil-y-Duran-Jose.zip/capturas/cap09_estado_hist.png
+File4[$e]=zip:///home/yafer/GoogleDrive/Uni/Base3/final/Final-Torrez-Yamil-y-Duran-Jose.zip/capturas/cap10_reporte_financiero.png
+File5[$e]=zip:///home/yafer/GoogleDrive/Uni/Base3/final/Final-Torrez-Yamil-y-Duran-Jose.zip/capturas/cap11_precio_scd2.png
+File6[$e]=zip:///home/yafer/GoogleDrive/Uni/Base3/final/Final-Torrez-Yamil-y-Duran-Jose.zip/diagramas/03_modelo_logico_extendido.png
+File7[$e]=zip:///home/yafer/GoogleDrive/Uni/Base3/final/Final-Torrez-Yamil-y-Duran-Jose.zip/diagramas/04_flujos_estados.png
+File8[$e]=zip:///home/yafer/GoogleDrive/Uni/Base3/final/Final-Torrez-Yamil-y-Duran-Jose.zip/diagramas/05_secuencia_emitir_factura.png
+File9[$e]=zip:///home/yafer/GoogleDrive/Uni/Base3/final/Final-Torrez-Yamil-y-Duran-Jose.zip/diagramas/01_arquitectura_capas.png
+Name1[$e]=cap07_errores_negocio.png
+Name10[$e]=02_componentes_dependencias.png
+Name2[$e]=cap08_bitacora.png
+Name3[$e]=cap09_estado_hist.png
+Name4[$e]=cap10_reporte_financiero.png
+Name5[$e]=cap11_precio_scd2.png
+Name6[$e]=03_modelo_logico_extendido.png
+Name7[$e]=04_flujos_estados.png
+Name8[$e]=05_secuencia_emitir_factura.png
+Name9[$e]=01_arquitectura_capas.png
 
 [SideBar]
 InformationSplitterSizes=219,256
