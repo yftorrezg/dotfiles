@@ -128,6 +128,7 @@ mp.register_event("file-loaded", function()
     hecho = true
     local path = ruta_actual()
     if not path then return end
+    if path:find("/.cache/kioexec/", 1, true) then return end  -- copia temporal de Dolphin (celular): no es un curso
     local dir = utils.split_path(path):gsub("/$", "")
     local raiz = raiz_del_curso(dir)
     if raiz and raiz ~= dir then cargar(raiz, true) end

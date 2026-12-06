@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """borrar-archivo.py — borra el archivo que mpv está reproduciendo (tecla Delete de notas.lua) y su .lrc.
 
-Uso: borrar-archivo.py RUTA [PID_DE_MPV]      Imprime una línea JSON: {"ok": bool, ...}
+Uso: borrar-archivo.py RUTA [PID_DE_MPV [URL_DEL_CELULAR]]      Imprime una línea JSON: {"ok": bool, ...}
 
 Tres casos:
   1. Abierto desde Dolphin con el celular (MTP): mpv reproduce una COPIA en ~/.cache/kioexec/...; el original
@@ -22,6 +22,7 @@ import sys
 from urllib.parse import unquote
 
 CACHE_KIO = os.path.expanduser("~/.cache/kioexec/")
+CACHE_CEL = os.path.expanduser("~/.cache/mpv-celular/")  # descargas de celular.lua
 SUFIJOS_LRC = ("_private.lrc", ".lrc")
 ESPERA = 90  # segundos máx. por operación con el celular
 
@@ -161,8 +162,8 @@ def main():
     pid = int(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2].isdigit() else 0
     if not os.path.isfile(ruta):
         salir({"ok": False, "error": "el archivo no existe"})
-    if ruta.startswith(CACHE_KIO):
-        url = origen_kio(ruta, pid) or origen_por_nombre(ruta)
+    if ruta.startswith((CACHE_KIO, CACHE_CEL)):
+        url = (sys.argv[3] if len(sys.argv) > 3 else "") or origen_kio(ruta, pid) or origen_por_nombre(ruta)
         if not url:
             salir({"ok": False, "error": "no encuentro el original en el celular (copia vieja: ábrelo de nuevo desde Dolphin)"})
         salir(borrar_celular(url, ruta))

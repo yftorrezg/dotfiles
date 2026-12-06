@@ -180,16 +180,7 @@ local function borrar_archivo(ruta, nombre)
         local donde = r.modo == "celular" and "del celular" or (r.modo == "papelera" and "→ papelera" or "borrado")
         local extra = #r.borrados > 1 and " y su .lrc" or ""
         mp.osd_message("🗑 «" .. nombre .. "»" .. extra .. " " .. donde, 3)
-        -- ¿queda algo más para reproducir? En la caché de kioexec solo cuentan los archivos de la misma
-        -- carpeta (los abiertos a la vez desde Dolphin); mpv arma una lista con carpetas vecinas viejas.
         local hay_mas = (mp.get_property_number("playlist-count") or 1) > 1
-        if ruta:find("/.cache/kioexec/", 1, true) then
-            local dir, n = ruta:match("^(.*)/[^/]+$"), 0
-            for _, e in ipairs(mp.get_property_native("playlist") or {}) do
-                if not e.current and e.filename:sub(1, #dir + 1) == dir .. "/" then n = n + 1 end
-            end
-            hay_mas = n > 0
-        end
         if hay_mas then
             mp.commandv("playlist-remove", "current")   -- pasa al siguiente
         else
@@ -202,8 +193,10 @@ mp.add_forced_key_binding("DEL", "borrar-video-y-apuntes", function()
     local ruta = ruta_video()
     if ruta and not ruta:match("^%a[%w+.-]*://") then
         local ext = (ruta:match("%.([^./]+)$") or ""):lower()
-        local celular = ruta:find("/.cache/kioexec/", 1, true) or ruta:find("/gvfs/", 1, true)
-        if celular or EXT_AUDIO[ext] then
+        if ruta:find("/.cache/kioexec/", 1, true) or ruta:find("/.cache/mpv-celular/", 1, true) then
+            return mp.commandv("script-message-to", "celular", "borrar")   -- celular.lua: borra y pasa al siguiente
+        end
+        if ruta:find("/gvfs/", 1, true) or EXT_AUDIO[ext] then
             local nombre = ruta:match("([^/]+)$") or "archivo"
             return borrar_archivo(ruta, nombre)
         end
@@ -217,11 +210,4 @@ mp.add_forced_key_binding("DEL", "borrar-video-y-apuntes", function()
             mp.osd_message("No pude borrar: " .. ((r and r.error) or "el servidor no responde"), 4)
         end
     end)
-end)
-
--- Archivos abiertos desde Dolphin (copia en ~/.cache/kioexec): sin lista automática de carpetas vecinas.
--- Con directory-mode=recursive mpv metía copias viejas de otras sesiones y Supr ya no sabía de dónde venían.
-mp.add_hook("on_load", 10, function()
-    local f = mp.get_property("stream-open-filename") or ""
-    mp.set_property("autocreate-playlist", f:find("/.cache/kioexec/", 1, true) and "no" or "filter")
 end)
