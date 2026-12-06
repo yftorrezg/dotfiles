@@ -12,26 +12,26 @@ ThumbnailSplitterSizes=764,220
 MenuBar=Disabled
 
 [Recent Files]
-File1[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap11_precio_scd2.png
-File10[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/sqldeveloper_web/cap01_objetos_valid.png
-File2[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap12_explain_indice.png
-File3[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap13_auditoria.png
-File4[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap14_app_sin_acceso.png
-File5[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap01_objetos_valid.png
-File6[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap02_paquetes.png
-File7[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap03_errores_vacio.png
-File8[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap04_dependencias.png
-File9[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap05_subprogramas.png
-Name1[$e]=cap11_precio_scd2.png
-Name10[$e]=cap01_objetos_valid.png
-Name2[$e]=cap12_explain_indice.png
-Name3[$e]=cap13_auditoria.png
-Name4[$e]=cap14_app_sin_acceso.png
-Name5[$e]=cap01_objetos_valid.png
-Name6[$e]=cap02_paquetes.png
-Name7[$e]=cap03_errores_vacio.png
-Name8[$e]=cap04_dependencias.png
-Name9[$e]=cap05_subprogramas.png
+File1[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap13_auditoria.png
+File10[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Images/Sent/IMG-20250731-WA0002.jpg
+File2[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap14_app_sin_acceso.png
+File3[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap01_objetos_valid.png
+File4[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap02_paquetes.png
+File5[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap03_errores_vacio.png
+File6[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap04_dependencias.png
+File7[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap05_subprogramas.png
+File8[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/sqldeveloper_web/cap01_objetos_valid.png
+File9[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Images/Sent/IMG-20250728-WA0041.jpg
+Name1[$e]=cap13_auditoria.png
+Name10[$e]=IMG-20250731-WA0002.jpg
+Name2[$e]=cap14_app_sin_acceso.png
+Name3[$e]=cap01_objetos_valid.png
+Name4[$e]=cap02_paquetes.png
+Name5[$e]=cap03_errores_vacio.png
+Name6[$e]=cap04_dependencias.png
+Name7[$e]=cap05_subprogramas.png
+Name8[$e]=cap01_objetos_valid.png
+Name9[$e]=IMG-20250728-WA0041.jpg
 
 [SideBar]
 InformationSplitterSizes=219,256

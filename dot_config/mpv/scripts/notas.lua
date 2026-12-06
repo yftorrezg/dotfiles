@@ -7,7 +7,10 @@
 --            🔊 lo lee en voz alta). Esc o i la cierra y sigue el video.
 --   I        (Shift+i) la misma ventana en la pestaña Capturas: la captura clave/esenciales más cercana a este minuto
 --   r        recortar el principio / final de este video (misma ventana; puede detectar la intro sola)
---   Delete   borra este video Y sus apuntes (van a la papelera), sin preguntar, y pasa al siguiente
+--   Supr     (DEL) borra este video Y sus apuntes (van a la papelera), sin preguntar, y pasa al siguiente.
+--            En MÚSICA o en archivos abiertos desde el celular (Dolphin/MTP) usa panel-notas/borrar-archivo.py:
+--            borra también el .lrc, con UNA tecla. Del celular se borra el original (MTP no tiene papelera),
+--            pero la copia que bajó Dolphin va a la papelera de la PC por si hay que recuperarla.
 --
 -- Las notas se guardan en ~/Documentos/Notas-cursos/<nombre del video>/ (notas.md, notas.json, capturas/).
 -- El panel (panel-notas/servidor.py + panel.html) habla con mpv por un socket IPC; aquí se abre ese
@@ -160,7 +163,51 @@ local function llamar(ruta, cuerpo, cb)
     intento(true)
 end
 
-mp.add_forced_key_binding("Delete", "borrar-video-y-apuntes", function()
+-- Delete en música o en archivos abiertos desde el celular (Dolphin/MTP) → borrar-archivo.py:
+-- borra el archivo (+ su .lrc) con una tecla. Del celular: original borrado, copia local a la papelera.
+local borrar_py = base .. "/borrar-archivo.py"
+local EXT_AUDIO = { mp3 = true, m4a = true, aac = true, ogg = true, opus = true, flac = true, wav = true, wma = true, mka = true }
+
+local function borrar_archivo(ruta, nombre)
+    mp.osd_message("Borrando «" .. nombre .. "»…", 60)
+    mp.command_native_async({ name = "subprocess", playback_only = false, capture_stdout = true,
+        args = { "python3", borrar_py, ruta, tostring(mp.get_property_number("pid") or 0) } }, function(_, res)
+        local r = res and res.stdout and utils.parse_json(res.stdout) or nil
+        if not (r and r.ok) then
+            mp.osd_message("No pude borrar: " .. ((r and r.error) or "falló el script"), 5)
+            return
+        end
+        local donde = r.modo == "celular" and "del celular" or (r.modo == "papelera" and "→ papelera" or "borrado")
+        local extra = #r.borrados > 1 and " y su .lrc" or ""
+        mp.osd_message("🗑 «" .. nombre .. "»" .. extra .. " " .. donde, 3)
+        -- ¿queda algo más para reproducir? En la caché de kioexec solo cuentan los archivos de la misma
+        -- carpeta (los abiertos a la vez desde Dolphin); mpv arma una lista con carpetas vecinas viejas.
+        local hay_mas = (mp.get_property_number("playlist-count") or 1) > 1
+        if ruta:find("/.cache/kioexec/", 1, true) then
+            local dir, n = ruta:match("^(.*)/[^/]+$"), 0
+            for _, e in ipairs(mp.get_property_native("playlist") or {}) do
+                if not e.current and e.filename:sub(1, #dir + 1) == dir .. "/" then n = n + 1 end
+            end
+            hay_mas = n > 0
+        end
+        if hay_mas then
+            mp.commandv("playlist-remove", "current")   -- pasa al siguiente
+        else
+            mp.add_timeout(1.2, function() mp.commandv("quit") end)
+        end
+    end)
+end
+
+mp.add_forced_key_binding("DEL", "borrar-video-y-apuntes", function()
+    local ruta = ruta_video()
+    if ruta and not ruta:match("^%a[%w+.-]*://") then
+        local ext = (ruta:match("%.([^./]+)$") or ""):lower()
+        local celular = ruta:find("/.cache/kioexec/", 1, true) or ruta:find("/gvfs/", 1, true)
+        if celular or EXT_AUDIO[ext] then
+            local nombre = ruta:match("([^/]+)$") or "archivo"
+            return borrar_archivo(ruta, nombre)
+        end
+    end
     local nombre = (mp.get_property("media-title") or "video")
     llamar("/api/borrar-actual", "{}", function(r)
         if r and r.ok then
@@ -170,4 +217,11 @@ mp.add_forced_key_binding("Delete", "borrar-video-y-apuntes", function()
             mp.osd_message("No pude borrar: " .. ((r and r.error) or "el servidor no responde"), 4)
         end
     end)
+end)
+
+-- Archivos abiertos desde Dolphin (copia en ~/.cache/kioexec): sin lista automática de carpetas vecinas.
+-- Con directory-mode=recursive mpv metía copias viejas de otras sesiones y Supr ya no sabía de dónde venían.
+mp.add_hook("on_load", 10, function()
+    local f = mp.get_property("stream-open-filename") or ""
+    mp.set_property("autocreate-playlist", f:find("/.cache/kioexec/", 1, true) and "no" or "filter")
 end)
