@@ -12,26 +12,26 @@ ThumbnailSplitterSizes=764,220
 MenuBar=Disabled
 
 [Recent Files]
-File1[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap13_auditoria.png
-File10[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Images/Sent/IMG-20250731-WA0002.jpg
-File2[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap14_app_sin_acceso.png
-File3[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap01_objetos_valid.png
-File4[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap02_paquetes.png
-File5[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap03_errores_vacio.png
-File6[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap04_dependencias.png
-File7[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/cap05_subprogramas.png
-File8[$e]=$HOME/GoogleDrive/Uni/Base3/final/entrega/capturas/sqldeveloper_web/cap01_objetos_valid.png
-File9[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Images/Sent/IMG-20250728-WA0041.jpg
-Name1[$e]=cap13_auditoria.png
-Name10[$e]=IMG-20250731-WA0002.jpg
-Name2[$e]=cap14_app_sin_acceso.png
-Name3[$e]=cap01_objetos_valid.png
-Name4[$e]=cap02_paquetes.png
-Name5[$e]=cap03_errores_vacio.png
-Name6[$e]=cap04_dependencias.png
-Name7[$e]=cap05_subprogramas.png
-Name8[$e]=cap01_objetos_valid.png
-Name9[$e]=IMG-20250728-WA0041.jpg
+File1[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Pictures/facturas-cessa-2026-11-12T10_23_56.355508.jpg
+File10[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Pictures/Telegram/IMG_20260814_190108_668.jpg
+File2[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Pictures/facturas-cessa-2026-11-12T10_24_37.300459.jpg
+File3[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Pictures/facturas-cessa-2026-11-12T10_25_14.902060.jpg
+File4[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Pictures/facturas-cessa-2026-11-12T10_25_51.559741.jpg
+File5[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Pictures/file_0000000068e0820e8252af92e4421b23.png
+File6[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Pictures/c3f98d8391f06818f4210f6650bcdf88.0000000.jpg
+File7[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Pictures/1784666909576.png
+File8[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Pictures/1784664978005.png
+File9[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Pictures/ChatGPT/image-1793624973014.jpg
+Name1[$e]=facturas-cessa-2026-11-12T10_23_56.355508.jpg
+Name10[$e]=IMG_20260814_190108_668.jpg
+Name2[$e]=facturas-cessa-2026-11-12T10_24_37.300459.jpg
+Name3[$e]=facturas-cessa-2026-11-12T10_25_14.902060.jpg
+Name4[$e]=facturas-cessa-2026-11-12T10_25_51.559741.jpg
+Name5[$e]=file_0000000068e0820e8252af92e4421b23.png
+Name6[$e]=c3f98d8391f06818f4210f6650bcdf88.0000000.jpg
+Name7[$e]=1784666909576.png
+Name8[$e]=1784664978005.png
+Name9[$e]=image-1793624973014.jpg
 
 [SideBar]
 InformationSplitterSizes=219,256
