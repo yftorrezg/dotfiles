@@ -28,7 +28,7 @@ if [[ "$URL" =~ [?\&]list= ]] && ! [[ "$URL" =~ [?\&]list=(RD|WL|LL) ]]; then EN
 
 printf '   %s1%s  🎬 Video          %smejor calidad%s\n' "$V" "$R" "$D" "$R"
 printf '   %s2%s  🎬 Video 720p     %smás liviano%s\n' "$V" "$R" "$D" "$R"
-printf '   %s3%s  🎵 MP3            %sa ~/Música/<artista>%s\n' "$V" "$R" "$D" "$R"
+printf '   %s3%s  🎵 MP3            %sa ~/Música%s\n' "$V" "$R" "$D" "$R"
 if [ "$EN_LISTA" = 1 ]; then
     printf '   %s4%s  📚 Lista entera en video\n' "$V" "$R"
     printf '   %s5%s  📚 Lista entera en MP3\n' "$V" "$R"

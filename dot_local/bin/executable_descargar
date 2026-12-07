@@ -8,7 +8,7 @@
 #
 # Dónde queda cada cosa (carpeta del sitio, así no se mezcla todo):
 #   ~/Vídeos/Descargas/YouTube|TikTok|Instagram|Facebook|X|Otros/…   (playlists: en su carpeta, numeradas)
-#   ~/Música/<Artista>/<canción>.mp3        ~/Música/Listas/<playlist>/NN - <canción>.mp3
+#   ~/Música/<canción>.mp3   (todo el audio en una sola carpeta, sin subcarpetas)
 # Variables opcionales: NAVEGADOR=brave|firefox|chrome (sesión), DESTINO=/ruta (solo videos),
 #   SIN_COOKIES=1 (no usar la sesión del navegador).
 set -uo pipefail
@@ -72,11 +72,11 @@ bajar() {  # bajar <url>: arma los argumentos de yt-dlp y lo ejecuta
                --parse-metadata "title:(?P<artist>[^-]+?) - "
                --replace-in-metadata "track,title" "(?i)\s*[(\[][^)\]]*(official|lyric|letra|audio|video|visuali[sz]er|4k|hd)[^)\]]*[)\]]" "")
         if [ "$site" != YouTube ]; then  # TikTok/Insta/etc.: "sonido original" se repite mil veces
-            args+=(-o "$site/%(uploader&{} - |)s%(track,title).70B [%(id)s].%(ext)s")
+            args+=(-o "%(uploader&{} - |)s%(track,title).70B [%(id)s].%(ext)s")
         elif [ "$LISTA" = 1 ] || { [[ "$url" =~ [?\&]list= ]] && ! [[ "$url" =~ ([?\&]v=|youtu\.be/|/shorts/) ]]; }; then
-            args+=(-o "Listas/%(playlist_title|Sin nombre)s/%(playlist_index&{:02d} - |)s%(track,title)s.%(ext)s")
-        else  # canción suelta: en la carpeta de su artista
-            args+=(-o "%(artists.0,artist,creator,channel,uploader|Desconocido)s/%(track,title)s.%(ext)s")
+            args+=(-o "%(track,title)s.%(ext)s")
+        else  # canción suelta: directo en ~/Música, sin subcarpetas
+            args+=(-o "%(track,title)s.%(ext)s")
         fi
     else
         base="${DESTINO:-$VIDEOS/Descargas}"
