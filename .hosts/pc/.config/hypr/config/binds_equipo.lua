@@ -15,10 +15,11 @@ hl.bind(mainMod .. " + SHIFT + 2",                    hl.dsp.window.move({ monit
 -- rango de workspaces (MONITOR1: 1..NUM_WPM, MONITOR2: NUM_WPM+1..2*NUM_WPM, etc.)
 -- y el índice de "escritorio virtual" i selecciona el workspace correspondiente
 -- de ese rango en cada monitor conectado.
-local monitorSlots = { MONITOR1, MONITOR2, MONITOR3 }
+-- (07/12/2026) Lista dinamica: monitorList() (variables.lua) incluye todas las pantallas conectadas.
+local function monitorSlotsNow() return monitorList() end
 
 local function switchVirtualDesktop(i)
-    for slot, output in ipairs(monitorSlots) do
+    for slot, output in ipairs(monitorSlotsNow()) do
         if output ~= "" then
             local mon = hl.get_monitor(output)
             if mon then
@@ -31,7 +32,7 @@ end
 local function currentVirtualDesktopIndex()
     local mon = hl.get_active_monitor()
     if not mon or not mon.active_workspace then return 1 end
-    for slot, output in ipairs(monitorSlots) do
+    for slot, output in ipairs(monitorSlotsNow()) do
         if output == mon.name then
             local rel = mon.active_workspace.id - (slot - 1) * NUM_WPM
             if rel >= 1 and rel <= NUM_WPM then return rel end
@@ -53,7 +54,7 @@ end
 local function cycleVirtualDesktopWindows()
     local cur = currentVirtualDesktopIndex()
     local windows = {}
-    for slot, output in ipairs(monitorSlots) do
+    for slot, output in ipairs(monitorSlotsNow()) do
         if output ~= "" then
             for _, w in ipairs(hl.get_windows({ workspace = (slot - 1) * NUM_WPM + cur })) do
                 windows[#windows + 1] = w
