@@ -20,6 +20,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -28,6 +29,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -53,6 +55,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -61,6 +64,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Facebook",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -84,6 +88,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -92,6 +97,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -117,6 +123,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -125,6 +132,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Instagram",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -148,6 +156,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -156,6 +165,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -181,6 +191,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -189,6 +200,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "TikTok",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -212,6 +224,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -220,6 +233,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -245,6 +259,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -253,6 +268,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "WhatsApp",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -276,6 +292,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -284,6 +301,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -309,6 +327,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -317,6 +336,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Telegram",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -340,6 +360,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -348,6 +369,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -373,6 +395,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/youtube.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -381,6 +404,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "YouTube",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -404,6 +428,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -412,6 +437,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -437,6 +463,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -445,6 +472,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Canva",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -468,6 +496,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -476,6 +505,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -501,6 +531,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -509,6 +540,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Figma",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -532,6 +564,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -540,6 +573,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -565,6 +599,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -573,6 +608,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Ideogram",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -596,6 +632,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -604,6 +641,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -629,6 +667,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -637,6 +676,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Bing\nImage",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -660,6 +700,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -668,6 +709,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -693,6 +735,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -701,6 +744,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Dribbble",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -724,6 +768,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -732,6 +777,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -757,6 +803,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -765,6 +812,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Gamma",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -788,6 +836,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/switchProfile.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -796,6 +845,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -820,6 +870,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -828,6 +879,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Estudio",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -851,6 +903,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/switchProfile.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -859,6 +912,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -883,6 +937,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -891,6 +946,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Uni",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -914,6 +970,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/switchProfile.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -922,6 +979,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -946,6 +1004,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -954,6 +1013,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Dev",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -977,6 +1037,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/switchProfile.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -985,6 +1046,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -1009,6 +1071,7 @@
           "colour": "#000000",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -1017,6 +1080,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Redes",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -1040,6 +1104,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -1048,6 +1113,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -1073,6 +1139,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/screenshot.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -1081,6 +1148,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Captura",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -1104,6 +1172,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -1112,6 +1181,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -1137,6 +1207,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/carpeta-flecha.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -1145,6 +1216,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Descargar",
+          "text_override": null,
           "underline": false
         }
       ]

@@ -20,6 +20,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "custom-icons/numero-1.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -28,6 +29,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -52,6 +54,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/numero-1.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -60,6 +63,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Redes",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -83,6 +87,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "custom-icons/numero-1.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -91,6 +96,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -115,6 +121,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/numero-2.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -123,6 +130,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Ocio",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -146,6 +154,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "custom-icons/numero-1.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -154,6 +163,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -178,6 +188,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/numero-3.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -186,6 +197,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Estudio",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -209,6 +221,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "custom-icons/numero-1.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -217,6 +230,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -241,6 +255,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/numero-4.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -249,6 +264,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Práctica",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -272,6 +288,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "custom-icons/numero-1.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -280,6 +297,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -304,6 +322,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/numero-5.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -312,6 +331,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Claude",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -335,6 +355,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "custom-icons/numero-1.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -343,6 +364,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -367,6 +389,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/arrow-left.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -375,6 +398,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Escritorio\n◄",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -398,6 +422,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "custom-icons/numero-1.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -406,6 +431,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -430,6 +456,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/arrow-right.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -438,6 +465,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Escritorio\n►",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -461,6 +489,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -469,6 +498,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -494,6 +524,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/equis.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -502,6 +533,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Cerrar\nventana",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -525,6 +557,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -533,6 +566,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -558,6 +592,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/pantalla-completa.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -566,6 +601,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Pantalla\ncompleta",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -589,6 +625,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -597,6 +634,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -622,6 +660,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/flotar.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -630,6 +669,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Flotar/Mosaico",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -653,6 +693,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/switchProfile.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -661,6 +702,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -685,6 +727,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -693,6 +736,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Diario",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -716,6 +760,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/switchProfile.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -724,6 +769,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -748,6 +794,7 @@
           "colour": "#000000",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -756,6 +803,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Escritorios",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -779,6 +827,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/switchProfile.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -787,6 +836,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -811,6 +861,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -819,6 +870,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Contenido",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -842,6 +894,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -850,6 +903,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -875,6 +929,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/captura.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -883,6 +938,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Captura\nregión",
+          "text_override": null,
           "underline": false
         }
       ]
@@ -906,6 +962,7 @@
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
             "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
@@ -914,6 +971,7 @@
             "stroke_size": 3,
             "style": "Regular",
             "text": "",
+            "text_override": null,
             "underline": false
           }
         ],
@@ -939,6 +997,7 @@
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/microfono-estudio.png",
+          "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
@@ -947,6 +1006,7 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Dictado\nES",
+          "text_override": null,
           "underline": false
         }
       ]
