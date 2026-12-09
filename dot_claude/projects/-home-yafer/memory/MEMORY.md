@@ -24,3 +24,4 @@
 - [Cursos v10: apuntes cortos y carpetas limpias](apuntes-v9-presupuesto-lectura.md) — 08/11: Apuntes/, sin todas-las-capturas, ordenar-curso.py, rearmar-curso.py; piloto Oracle
 - [Atajos en chuletas 25-33](atajos-chuletas.md) — hojas de atajos del sistema y apps; 26/27 se regeneran con atajos-doc.py
 - [Decks en negro](decks-pantallas-negras.md) — resuelto 09/12: era el hub USB, decks directo a la PC; tecla Brillo del XL deja brightness 0.
+- [Decks: páginas por programa](decks-paginas-por-programa.md) — XL cambia solo con Claude/OpenCode/Codex/shell; siguen VS Code, multimedia, D6, Mirabox (C6 no se pulsa).

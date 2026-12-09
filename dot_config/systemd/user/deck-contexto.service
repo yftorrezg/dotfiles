@@ -1,0 +1,13 @@
+[Unit]
+Description=Stream Deck XL: página según el programa enfocado
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 %h/.config/hypr/scripts/deck-contexto.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target

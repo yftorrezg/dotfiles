@@ -1,0 +1,103 @@
+"""Lo que comparten deck-contexto.py (cambia la página del XL) y deck-tecla.py (ejecuta las teclas)."""
+import json
+import os
+import subprocess
+import time
+from pathlib import Path
+
+RUNTIME = Path(os.environ.get("XDG_RUNTIME_DIR", f"/run/user/{os.getuid()}"))
+FIJADO = RUNTIME / "deck-fijado"          # existe = la página no cambia sola
+ULTIMO_PANEL = RUNTIME / "deck-panel.json"  # último panel de kitty enfocado
+AJUSTES = Path.home() / ".config/opendeck/settings.json"
+XL = "sd-A00NA538346JSS"
+AGENTES = {"claude": "Claude", "opencode": "OpenCode", ".opencode": "OpenCode", "codex": "Codex"}
+
+
+def correr(*cmd, timeout=5):
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+
+
+def opendeck_pid():
+    return correr("pgrep", "-ox", "opendeck").stdout.strip()
+
+
+def opendeck(mensaje):
+    """Manda un evento a la copia de OpenDeck abierta (si no hay ninguna, no la arranca)."""
+    if opendeck_pid():
+        correr("/usr/bin/opendeck", "--process-message", json.dumps(mensaje), timeout=10)
+
+
+def pagina(perfil):
+    opendeck({"event": "switchProfile", "device": XL, "profile": perfil})
+
+
+def avisar(texto):
+    correr("notify-send", "-t", "1800", "-a", "Stream Deck", "Stream Deck", texto)
+
+
+def ventana_activa():
+    try:
+        return json.loads(correr("hyprctl", "activewindow", "-j").stdout or "{}")
+    except (ValueError, subprocess.TimeoutExpired):
+        return {}
+
+
+def kitten(pid, *args):
+    return correr("kitten", "@", "--to", f"unix:@kitty-{pid}", *args)
+
+
+def agente_de(procesos):
+    """'Claude' | 'OpenCode' | 'Codex' | None según los procesos en primer plano de un panel."""
+    for p in procesos:
+        for arg in p.get("cmdline", [])[:2]:  # [1] cubre «node …/codex»
+            nombre = os.path.basename(arg)
+            if nombre in AGENTES:
+                return AGENTES[nombre]
+    return None
+
+
+def panel_de(pid, ventana=None):
+    """Panel activo de la kitty `pid` → {'pid', 'id', 'agente'}; None si no tiene control remoto."""
+    r = kitten(pid, "ls")
+    if r.returncode:
+        return None
+    activos = []
+    for so in json.loads(r.stdout):
+        for tab in so["tabs"]:
+            for w in tab["windows"]:
+                if ventana is not None and w["id"] == ventana:
+                    activos = [(9, w)]
+                    break
+                if ventana is None and w["is_active"] and tab["is_active"]:
+                    activos.append((2 * so["is_focused"] + so.get("last_focused", False), w))
+    if not activos:
+        return None
+    w = max(activos, key=lambda a: a[0])[1]
+    return {"pid": pid, "id": w["id"], "agente": agente_de(w.get("foreground_processes", []))}
+
+
+def guardar_panel(panel):
+    ULTIMO_PANEL.write_text(json.dumps(panel))
+
+
+def panel_destino():
+    """El panel al que van las teclas: el enfocado; con la página fijada, el último que lo estuvo."""
+    v = ventana_activa()
+    if v.get("class") == "kitty":
+        return panel_de(v["pid"])
+    if FIJADO.exists() and ULTIMO_PANEL.exists():
+        p = json.loads(ULTIMO_PANEL.read_text())
+        return panel_de(p["pid"], p["id"])
+    return None
+
+
+def brillo_actual():
+    try:
+        return json.loads(AJUSTES.read_text())["brightness"]
+    except (OSError, ValueError, KeyError):
+        return 100
+
+
+def alternar_brillo():
+    opendeck({"event": "deviceBrightness", "action": "set", "value": 0 if brillo_actual() > 0 else 100})
+    time.sleep(0.3)

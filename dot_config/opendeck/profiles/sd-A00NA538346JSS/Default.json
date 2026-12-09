@@ -500,7 +500,7 @@
             "image_scale": 100,
             "name": "",
             "show": true,
-            "size": 16,
+            "size": 13,
             "stroke_colour": "#000000",
             "stroke_size": 3,
             "style": "Regular",
@@ -510,7 +510,7 @@
           }
         ],
         "supported_in_multi_actions": true,
-        "tooltip": "Run a command",
+        "tooltip": "GIMP",
         "uuid": "com.amansprojects.starterpack.runcommand",
         "visible_in_action_list": true
       },
@@ -518,7 +518,7 @@
       "context": "Keypad.7.0",
       "current_state": 0,
       "settings": {
-        "down": "bash /home/yafer/.config/hypr/scripts/traducir-seleccion.sh",
+        "down": "uwsm app -- gimp",
         "file": "",
         "rotate": "",
         "show": false,
@@ -526,20 +526,20 @@
       },
       "states": [
         {
-          "alignment": "middle",
-          "background_colour": "#000000",
+          "alignment": "bottom",
+          "background_colour": "#b91c1c",
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
-          "image": "0.png",
+          "image": "custom-icons/gimp.png",
           "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
-          "size": 16,
+          "size": 11,
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "ingles\ntraductor",
+          "text": "GIMP",
           "text_override": null,
           "underline": false
         }
@@ -2496,26 +2496,27 @@
     {
       "action": {
         "controllers": [
-          "Keypad"
+          "Keypad",
+          "Encoder"
         ],
         "disable_automatic_states": false,
         "encoder": null,
-        "icon": "opendeck/toggle-action.png",
-        "name": "Toggle Action",
-        "plugin": "opendeck",
-        "property_inspector": "",
+        "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+        "name": "Run Command",
+        "plugin": "com.amansprojects.starterpack.sdPlugin",
+        "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/runCommand.html",
         "states": [
           {
             "alignment": "middle",
             "background_colour": "#000000",
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
-            "image": "opendeck/toggle-action.png",
+            "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
             "image_override": null,
             "image_scale": 100,
             "name": "",
             "show": true,
-            "size": 16,
+            "size": 13,
             "stroke_colour": "#000000",
             "stroke_size": 3,
             "style": "Regular",
@@ -2524,146 +2525,21 @@
             "underline": false
           }
         ],
-        "supported_in_multi_actions": false,
-        "tooltip": "Apaga/prende la pantalla de este deck",
-        "uuid": "opendeck.toggleaction",
+        "supported_in_multi_actions": true,
+        "tooltip": "Apaga o enciende las pantallas de los 3 decks",
+        "uuid": "com.amansprojects.starterpack.runcommand",
         "visible_in_action_list": true
       },
-      "children": [
-        {
-          "action": {
-            "controllers": [
-              "Keypad",
-              "Encoder"
-            ],
-            "disable_automatic_states": false,
-            "encoder": null,
-            "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/deviceBrightness.png",
-            "name": "Device Brightness",
-            "plugin": "com.amansprojects.starterpack.sdPlugin",
-            "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/deviceBrightness.html",
-            "states": [
-              {
-                "alignment": "middle",
-                "background_colour": "#000000",
-                "colour": "#FFFFFF",
-                "family": "Liberation Sans",
-                "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/deviceBrightness.png",
-                "image_override": null,
-                "image_scale": 100,
-                "name": "",
-                "show": true,
-                "size": 16,
-                "stroke_colour": "#000000",
-                "stroke_size": 3,
-                "style": "Regular",
-                "text": "",
-                "text_override": null,
-                "underline": false
-              }
-            ],
-            "supported_in_multi_actions": true,
-            "tooltip": "Change the device brightness",
-            "uuid": "com.amansprojects.starterpack.devicebrightness",
-            "visible_in_action_list": true
-          },
-          "children": null,
-          "context": "Keypad.31.1",
-          "current_state": 0,
-          "settings": {
-            "action": "set",
-            "value": 0
-          },
-          "states": [
-            {
-              "alignment": "middle",
-              "background_colour": "#000000",
-              "colour": "#FFFFFF",
-              "family": "Liberation Sans",
-              "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/deviceBrightness.png",
-              "image_override": null,
-              "image_scale": 100,
-              "name": "",
-              "show": true,
-              "size": 16,
-              "stroke_colour": "#000000",
-              "stroke_size": 3,
-              "style": "Regular",
-              "text": "",
-              "text_override": null,
-              "underline": false
-            }
-          ]
-        },
-        {
-          "action": {
-            "controllers": [
-              "Keypad",
-              "Encoder"
-            ],
-            "disable_automatic_states": false,
-            "encoder": null,
-            "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/deviceBrightness.png",
-            "name": "Device Brightness",
-            "plugin": "com.amansprojects.starterpack.sdPlugin",
-            "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/deviceBrightness.html",
-            "states": [
-              {
-                "alignment": "middle",
-                "background_colour": "#000000",
-                "colour": "#FFFFFF",
-                "family": "Liberation Sans",
-                "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/deviceBrightness.png",
-                "image_override": null,
-                "image_scale": 100,
-                "name": "",
-                "show": true,
-                "size": 16,
-                "stroke_colour": "#000000",
-                "stroke_size": 3,
-                "style": "Regular",
-                "text": "",
-                "text_override": null,
-                "underline": false
-              }
-            ],
-            "supported_in_multi_actions": true,
-            "tooltip": "Change the device brightness",
-            "uuid": "com.amansprojects.starterpack.devicebrightness",
-            "visible_in_action_list": true
-          },
-          "children": null,
-          "context": "Keypad.31.2",
-          "current_state": 0,
-          "settings": {
-            "action": "set",
-            "value": 100
-          },
-          "states": [
-            {
-              "alignment": "middle",
-              "background_colour": "#000000",
-              "colour": "#FFFFFF",
-              "family": "Liberation Sans",
-              "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/deviceBrightness.png",
-              "image_override": null,
-              "image_scale": 100,
-              "name": "",
-              "show": true,
-              "size": 16,
-              "stroke_colour": "#000000",
-              "stroke_size": 3,
-              "style": "Regular",
-              "text": "",
-              "text_override": null,
-              "underline": false
-            }
-          ]
-        }
-      ],
+      "children": null,
       "context": "Keypad.31.0",
       "current_state": 0,
-      "settings": {},
+      "settings": {
+        "down": "python3 /home/yafer/.config/hypr/scripts/deck-tecla.py brillo",
+        "file": "",
+        "rotate": "",
+        "show": false,
+        "up": ""
+      },
       "states": [
         {
           "alignment": "middle",
