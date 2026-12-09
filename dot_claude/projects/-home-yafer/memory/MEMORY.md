@@ -26,3 +26,4 @@
 - [Decks en negro](decks-pantallas-negras.md) — resuelto 09/12: era el hub USB, decks directo a la PC; tecla Brillo del XL deja brightness 0.
 - [Decks: páginas por programa](decks-paginas-por-programa.md) — XL cambia solo con Claude/OpenCode/Codex/shell; siguen VS Code, multimedia, D6, Mirabox (C6 no se pulsa).
 - [Decks: etiquetas = comandos](decks-etiquetas-comandos.md) — en cada tecla el comando/atajo real, para memorizarlo.
+- [Editor web de los decks](decks-editor-web.md) — deck.json + deck-sync; publicada en yafer-decks.netlify.app; ojo dotsync pisa ediciones.

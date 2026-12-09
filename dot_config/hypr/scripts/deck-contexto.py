@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Pone en el Stream Deck XL la página del programa enfocado.
 
-kitty con Claude / OpenCode / Codex → su página · kitty sin agente → Shell · lo demás → General.
+kitty con un agente (Claude, OpenCode, Codex, Antigravity…; ver «activa» en deck.json) → su página · kitty sin agente → Shell · lo demás → General.
 Solo manda el cambio cuando la página que corresponde cambia (o OpenDeck se reinicia), así que una
 página elegida a mano se queda hasta que cambies de programa. Con «Fijar página» no cambia nada.
 """
@@ -10,19 +10,20 @@ import select
 import socket
 import time
 
-from deck_comun import (FIJADO, RUNTIME, guardar_panel, opendeck_pid, pagina, panel_de, ventana_activa)
+from deck_comun import (FIJADO, RUNTIME, activadores, guardar_panel, opendeck_pid, pagina, pagina_de, panel_de,
+                        ventana_activa)
 
 
 def pagina_actual():
     v = ventana_activa()
     if v.get("class") != "kitty":
-        return "Default"
+        return activadores()[1].get(v.get("class"), "Default")
     panel = panel_de(v["pid"])
     if not panel:  # kitty abierta antes de activar el control remoto
         return "Default"
     if not FIJADO.exists():
         guardar_panel(panel)
-    return f"IA-{panel['agente']}" if panel["agente"] else "Shell"
+    return pagina_de(panel["agente"]) if panel["agente"] else "Shell"
 
 
 def eventos_hyprland():

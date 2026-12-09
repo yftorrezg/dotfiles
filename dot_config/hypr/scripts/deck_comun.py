@@ -10,7 +10,24 @@ FIJADO = RUNTIME / "deck-fijado"          # existe = la página no cambia sola
 ULTIMO_PANEL = RUNTIME / "deck-panel.json"  # último panel de kitty enfocado
 AJUSTES = Path.home() / ".config/opendeck/settings.json"
 XL = "sd-A00NA538346JSS"
-AGENTES = {"claude": "Claude", "opencode": "OpenCode", ".opencode": "OpenCode", "codex": "Codex"}
+MODELO = Path.home() / "Documentos/StreamDeck/deck.json"  # lo edita la web de los decks
+# si no hay deck.json (otro equipo), estas son las páginas que aparecen solas
+PROCESOS = {"claude": "IA-Claude", "opencode": "IA-OpenCode", ".opencode": "IA-OpenCode", "codex": "IA-Codex"}
+
+
+def activadores():
+    """Páginas del XL que aparecen solas → ({proceso: página}, {clase de ventana: página})."""
+    try:
+        paginas = json.loads(MODELO.read_text(encoding="utf-8"))["decks"]["Stream Deck XL"]
+        procesos, clases = {}, {}
+        for p in paginas:
+            a = p.get("activa") or {}
+            procesos.update({x: p["nombre"] for x in a.get("procesos", [])})
+            if a.get("clase"):
+                clases[a["clase"]] = p["nombre"]
+        return procesos, clases
+    except (OSError, ValueError, KeyError, TypeError):
+        return PROCESOS, {}
 
 
 def correr(*cmd, timeout=5):
@@ -47,13 +64,22 @@ def kitten(pid, *args):
 
 
 def agente_de(procesos):
-    """'Claude' | 'OpenCode' | 'Codex' | None según los procesos en primer plano de un panel."""
+    """'Claude' | 'OpenCode' | … | None según los procesos en primer plano de un panel.
+
+    Es el nombre de la página sin «IA-»: coincide con el campo que usan las teclas de tipo agente.
+    """
+    paginas = activadores()[0]
     for p in procesos:
         for arg in p.get("cmdline", [])[:2]:  # [1] cubre «node …/codex»
             nombre = os.path.basename(arg)
-            if nombre in AGENTES:
-                return AGENTES[nombre]
+            if nombre in paginas:
+                return paginas[nombre].removeprefix("IA-")
     return None
+
+
+def pagina_de(agente):
+    """Nombre del perfil del XL para ese agente."""
+    return next((pg for pg in activadores()[0].values() if pg.removeprefix("IA-") == agente), f"IA-{agente}")
 
 
 def panel_de(pid, ventana=None):
