@@ -63,7 +63,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Estudiar",
+          "text": "Estudiar\nSuper+I",
           "text_override": null,
           "underline": false
         }
@@ -131,7 +131,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Tests",
+          "text": "Tests\nSuper\n+Alt+V",
           "text_override": null,
           "underline": false
         }
@@ -403,7 +403,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Ir a\ncurso",
+          "text": "Super+C\ncourse",
           "text_override": null,
           "underline": false
         }
@@ -471,7 +471,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Auto-captura",
+          "text": "Super\n+Alt+S",
           "text_override": null,
           "underline": false
         }
@@ -535,11 +535,11 @@
           "image_scale": 100,
           "name": "",
           "show": true,
-          "size": 13,
+          "size": 11,
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "YouTube\n→ apuntes",
+          "text": "Super\n+Alt+Y\nyoutube",
           "text_override": null,
           "underline": false
         }
@@ -603,11 +603,11 @@
           "image_scale": 100,
           "name": "",
           "show": true,
-          "size": 13,
+          "size": 11,
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Curso\n→ apuntes",
+          "text": "Super\n+Alt+A\nnotes",
           "text_override": null,
           "underline": false
         }
@@ -739,11 +739,11 @@
           "image_scale": 100,
           "name": "",
           "show": true,
-          "size": 13,
+          "size": 11,
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Config\ncurso",
+          "text": "Super\n+Alt+C\nconfig",
           "text_override": null,
           "underline": false
         }
@@ -1080,7 +1080,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Captura",
+          "text": "Ctrl+Shift+S",
           "text_override": null,
           "underline": false
         }
@@ -1148,7 +1148,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Descargar",
+          "text": "Super+D",
           "text_override": null,
           "underline": false
         }

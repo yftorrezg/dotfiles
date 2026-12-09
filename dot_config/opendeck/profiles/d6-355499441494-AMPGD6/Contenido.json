@@ -399,7 +399,7 @@
           "image_scale": 100,
           "name": "",
           "show": true,
-          "size": 13,
+          "size": 11,
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
@@ -675,7 +675,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Captura\npantalla",
+          "text": "Super\n+Print",
           "text_override": null,
           "underline": false
         }
@@ -805,7 +805,7 @@
           "image_scale": 100,
           "name": "",
           "show": true,
-          "size": 13,
+          "size": 11,
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
@@ -944,7 +944,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Captura\nregión",
+          "text": "Print",
           "text_override": null,
           "underline": false
         }
@@ -1012,7 +1012,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Dictado\nES",
+          "text": "Super+Alt\n+ Z",
           "text_override": null,
           "underline": false
         }

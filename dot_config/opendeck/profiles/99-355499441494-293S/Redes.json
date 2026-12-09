@@ -59,11 +59,11 @@
           "image_scale": 100,
           "name": "",
           "show": true,
-          "size": 13,
+          "size": 11,
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Facebook",
+          "text": "Super+Alt+F",
           "text_override": null,
           "underline": false
         }
@@ -127,11 +127,11 @@
           "image_scale": 100,
           "name": "",
           "show": true,
-          "size": 13,
+          "size": 11,
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Instagram",
+          "text": "Super+Alt+I",
           "text_override": null,
           "underline": false
         }
@@ -199,7 +199,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "TikTok",
+          "text": "Super+T",
           "text_override": null,
           "underline": false
         }
@@ -263,11 +263,11 @@
           "image_scale": 100,
           "name": "",
           "show": true,
-          "size": 13,
+          "size": 11,
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "WhatsApp",
+          "text": "Super+Alt+W",
           "text_override": null,
           "underline": false
         }
@@ -331,11 +331,11 @@
           "image_scale": 100,
           "name": "",
           "show": true,
-          "size": 13,
+          "size": 11,
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Telegram",
+          "text": "Super+Alt+T",
           "text_override": null,
           "underline": false
         }
@@ -403,7 +403,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "YouTube",
+          "text": "Super+Alt+Q",
           "text_override": null,
           "underline": false
         }
@@ -1147,7 +1147,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Captura",
+          "text": "Ctrl+Shift+S",
           "text_override": null,
           "underline": false
         }
@@ -1215,7 +1215,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Descargar",
+          "text": "Super+D",
           "text_override": null,
           "underline": false
         }

@@ -1147,7 +1147,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Captura",
+          "text": "Ctrl+Shift+S",
           "text_override": null,
           "underline": false
         }
@@ -1215,7 +1215,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Descargar",
+          "text": "Super+D",
           "text_override": null,
           "underline": false
         }
