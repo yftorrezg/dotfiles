@@ -7,14 +7,20 @@
   deck-tecla.py shell <comando …>                               lo escribe en una terminal sin agente
                                                                 (con «…» no pulsa Enter: completas ahí)
   deck-tecla.py kitty <panel-derecha|panel-abajo|foco-izquierda|foco-derecha|ampliar|zoom-mas|zoom-menos|pestana|ventana|cerrar>
+  deck-tecla.py atajo ctrl+shift+t [ctrl+s …]                  pulsa esos atajos en la ventana enfocada
+  deck-tecla.py pegar <acción>                                  pega el texto de esa acción de deck.json
+  deck-tecla.py xl <página|General|auto>                        página del XL a mano (queda fija) o automática
   deck-tecla.py historial | fijar | general | brillo
 """
+import json
 import re
+import subprocess
 import sys
 import time
 from pathlib import Path
 
-from deck_comun import (FIJADO, alternar_brillo, avisar, correr, kitten, pagina, panel_destino)
+from deck_comun import (CODIGOS, FIJADO, MODELO, MODIFICADORES, alternar_brillo, avisar, correr, kitten, pagina,
+                        panel_de, panel_destino, ventana_activa)
 
 SCRIPTS = Path(__file__).resolve().parent
 
@@ -88,6 +94,49 @@ def historial():
     teclas(p, "ctrl+r")  # buscador de historial del shell
 
 
+def atajo(*combos):
+    """Pulsa los atajos con ydotool; si alguno no se entiende, no pulsa nada."""
+    secuencias = []
+    for combo in combos:
+        *mods, tecla = combo.lower().split("+")
+        if tecla not in CODIGOS or any(m not in MODIFICADORES for m in mods):
+            avisar(f"No entiendo el atajo «{combo}».")
+            return
+        codigos = [MODIFICADORES[m] for m in mods] + [CODIGOS[tecla]]
+        secuencias.append([f"{c}:1" for c in codigos] + [f"{c}:0" for c in reversed(codigos)])
+    for s in secuencias:
+        correr("ydotool", "key", *s)
+        time.sleep(0.05)
+
+
+def pegar(nombre):
+    texto = json.loads(MODELO.read_text(encoding="utf-8"))["catalogo"].get(nombre, {}).get("pegar")
+    if not texto:
+        avisar(f"«{nombre}» no tiene texto para pegar.")
+        return
+    v = ventana_activa()
+    if v.get("class") == "kitty":  # pegado entre corchetes: los saltos de línea no envían nada
+        p = panel_de(v["pid"])
+        if not p or hay_dialogo(p):
+            avisar("No puedo pegar aquí (¿hay una pregunta en pantalla?).")
+            return
+        subprocess.run(["kitten", "@", "--to", f"unix:@kitty-{p['pid']}", "send-text", "--match", f"id:{p['id']}",
+                        "--bracketed-paste=auto", "--stdin"], input=texto, text=True, timeout=10)
+    else:
+        subprocess.run(["wl-copy"], input=texto, text=True, stdout=subprocess.DEVNULL, timeout=10)
+        time.sleep(0.15)
+        atajo("ctrl+v")
+
+
+def xl(destino_xl):
+    if destino_xl == "auto":
+        FIJADO.unlink(missing_ok=True)
+        avisar("XL automático: cambia según la ventana.")
+    else:
+        FIJADO.touch()
+        pagina("Default" if destino_xl == "General" else destino_xl)
+
+
 def kitty(accion):
     p = destino()
     yo = f"id:{p['id']}"
@@ -118,6 +167,12 @@ def main():
         agente(*args)
     elif orden == "shell":
         shell(*args)
+    elif orden == "atajo":
+        atajo(*args)
+    elif orden == "pegar":
+        pegar(" ".join(args))
+    elif orden == "xl":
+        xl(" ".join(args))
     elif orden == "historial":
         historial()
     elif orden == "kitty":

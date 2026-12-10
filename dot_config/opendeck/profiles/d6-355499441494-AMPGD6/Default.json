@@ -34,7 +34,7 @@
           }
         ],
         "supported_in_multi_actions": true,
-        "tooltip": "Captura portapapeles",
+        "tooltip": "Mic",
         "uuid": "com.amansprojects.starterpack.runcommand",
         "visible_in_action_list": true
       },
@@ -42,7 +42,7 @@
       "context": "Keypad.0.0",
       "current_state": 0,
       "settings": {
-        "down": "bash /home/yafer/.config/hypr/scripts/captura-portapapeles.sh",
+        "down": "noctalia msg mic-mute",
         "file": "",
         "rotate": "",
         "show": false,
@@ -51,10 +51,10 @@
       "states": [
         {
           "alignment": "bottom",
-          "background_colour": "#374151",
+          "background_colour": "#0e7490",
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
-          "image": "custom-icons/portapapeles.png",
+          "image": "custom-icons/microphone.png",
           "image_override": null,
           "image_scale": 100,
           "name": "",
@@ -63,7 +63,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Super\n+Shift+S",
+          "text": "Mic",
           "text_override": null,
           "underline": false
         }
@@ -102,7 +102,7 @@
           }
         ],
         "supported_in_multi_actions": true,
-        "tooltip": "Leer selección",
+        "tooltip": "Mute",
         "uuid": "com.amansprojects.starterpack.runcommand",
         "visible_in_action_list": true
       },
@@ -110,7 +110,7 @@
       "context": "Keypad.1.0",
       "current_state": 0,
       "settings": {
-        "down": "bash /home/yafer/.config/hypr/scripts/leer-seleccion.sh",
+        "down": "noctalia msg volume-mute",
         "file": "",
         "rotate": "",
         "show": false,
@@ -119,10 +119,10 @@
       "states": [
         {
           "alignment": "bottom",
-          "background_colour": "#15803d",
+          "background_colour": "#0e7490",
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
-          "image": "custom-icons/megafono.png",
+          "image": "custom-icons/volume-muted.png",
           "image_override": null,
           "image_scale": 100,
           "name": "",
@@ -131,7 +131,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Super+R",
+          "text": "Mute",
           "text_override": null,
           "underline": false
         }
@@ -170,7 +170,7 @@
           }
         ],
         "supported_in_multi_actions": true,
-        "tooltip": "Dictado EN",
+        "tooltip": "Vol−",
         "uuid": "com.amansprojects.starterpack.runcommand",
         "visible_in_action_list": true
       },
@@ -178,7 +178,7 @@
       "context": "Keypad.2.0",
       "current_state": 0,
       "settings": {
-        "down": "hyprwhspr record toggle --lang en",
+        "down": "noctalia msg volume-down",
         "file": "",
         "rotate": "",
         "show": false,
@@ -187,10 +187,10 @@
       "states": [
         {
           "alignment": "bottom",
-          "background_colour": "#15803d",
+          "background_colour": "#0e7490",
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
-          "image": "custom-icons/microfono-estudio.png",
+          "image": "custom-icons/volume-low.png",
           "image_override": null,
           "image_scale": 100,
           "name": "",
@@ -199,7 +199,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Super+Alt\n+ X",
+          "text": "Vol−",
           "text_override": null,
           "underline": false
         }
@@ -238,7 +238,7 @@
           }
         ],
         "supported_in_multi_actions": true,
-        "tooltip": "Elegir voz",
+        "tooltip": "Vol+",
         "uuid": "com.amansprojects.starterpack.runcommand",
         "visible_in_action_list": true
       },
@@ -246,7 +246,7 @@
       "context": "Keypad.3.0",
       "current_state": 0,
       "settings": {
-        "down": "bash /home/yafer/.config/hypr/scripts/actualizar-voz.sh",
+        "down": "noctalia msg volume-up",
         "file": "",
         "rotate": "",
         "show": false,
@@ -254,11 +254,11 @@
       },
       "states": [
         {
-          "alignment": "middle",
-          "background_colour": "#15803d",
+          "alignment": "bottom",
+          "background_colour": "#0e7490",
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
-          "image": "custom-icons/_nada.png",
+          "image": "custom-icons/volume-high.png",
           "image_override": null,
           "image_scale": 100,
           "name": "",
@@ -267,7 +267,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Super\n+Alt+R\nvoice",
+          "text": "Vol+",
           "text_override": null,
           "underline": false
         }
@@ -306,7 +306,7 @@
           }
         ],
         "supported_in_multi_actions": true,
-        "tooltip": "Hist. portapapeles",
+        "tooltip": "Apaga o enciende las pantallas de los 3 decks",
         "uuid": "com.amansprojects.starterpack.runcommand",
         "visible_in_action_list": true
       },
@@ -314,7 +314,7 @@
       "context": "Keypad.4.0",
       "current_state": 0,
       "settings": {
-        "down": "noctalia msg panel-toggle clipboard",
+        "down": "python3 /home/yafer/.config/hypr/scripts/deck-tecla.py brillo",
         "file": "",
         "rotate": "",
         "show": false,
@@ -335,7 +335,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Super+V\nclipboard",
+          "text": "Brillo\ndeck",
           "text_override": null,
           "underline": false
         }
@@ -374,7 +374,7 @@
           }
         ],
         "supported_in_multi_actions": true,
-        "tooltip": "Anterior",
+        "tooltip": "XL automático",
         "uuid": "com.amansprojects.starterpack.runcommand",
         "visible_in_action_list": true
       },
@@ -382,7 +382,7 @@
       "context": "Keypad.5.0",
       "current_state": 0,
       "settings": {
-        "down": "noctalia msg media previous",
+        "down": "python3 /home/yafer/.config/hypr/scripts/deck-tecla.py xl auto",
         "file": "",
         "rotate": "",
         "show": false,
@@ -391,7 +391,7 @@
       "states": [
         {
           "alignment": "middle",
-          "background_colour": "#0e7490",
+          "background_colour": "#374151",
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
@@ -403,7 +403,75 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "◄◄",
+          "text": "XL\nauto",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad",
+          "Encoder"
+        ],
+        "disable_automatic_states": false,
+        "encoder": null,
+        "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+        "name": "Run Command",
+        "plugin": "com.amansprojects.starterpack.sdPlugin",
+        "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/runCommand.html",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 13,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Fijar página",
+        "uuid": "com.amansprojects.starterpack.runcommand",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.6.0",
+      "current_state": 0,
+      "settings": {
+        "down": "python3 /home/yafer/.config/hypr/scripts/deck-tecla.py fijar",
+        "file": "",
+        "rotate": "",
+        "show": false,
+        "up": ""
+      },
+      "states": [
+        {
+          "alignment": "middle",
+          "background_colour": "#3f3f46",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "custom-icons/_nada.png",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 13,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "Pin\npage",
           "text_override": null,
           "underline": false
         }
@@ -447,7 +515,7 @@
         "visible_in_action_list": true
       },
       "children": null,
-      "context": "Keypad.6.0",
+      "context": "Keypad.7.0",
       "current_state": 0,
       "settings": {
         "down": "noctalia msg media toggle",
@@ -510,15 +578,15 @@
           }
         ],
         "supported_in_multi_actions": true,
-        "tooltip": "Siguiente",
+        "tooltip": "Captura región",
         "uuid": "com.amansprojects.starterpack.runcommand",
         "visible_in_action_list": true
       },
       "children": null,
-      "context": "Keypad.7.0",
+      "context": "Keypad.8.0",
       "current_state": 0,
       "settings": {
-        "down": "noctalia msg media next",
+        "down": "noctalia msg screenshot-region",
         "file": "",
         "rotate": "",
         "show": false,
@@ -526,9 +594,144 @@
       },
       "states": [
         {
-          "alignment": "middle",
-          "background_colour": "#0e7490",
+          "alignment": "bottom",
+          "background_colour": "#374151",
           "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "custom-icons/captura.png",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 11,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "Print",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad",
+          "Encoder"
+        ],
+        "disable_automatic_states": false,
+        "encoder": null,
+        "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+        "name": "Run Command",
+        "plugin": "com.amansprojects.starterpack.sdPlugin",
+        "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/runCommand.html",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 13,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Leer selección",
+        "uuid": "com.amansprojects.starterpack.runcommand",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.9.0",
+      "current_state": 0,
+      "settings": {
+        "down": "bash /home/yafer/.config/hypr/scripts/leer-seleccion.sh",
+        "file": "",
+        "rotate": "",
+        "show": false,
+        "up": ""
+      },
+      "states": [
+        {
+          "alignment": "bottom",
+          "background_colour": "#15803d",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "custom-icons/megafono.png",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 11,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "Super+R",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad",
+          "Encoder"
+        ],
+        "disable_automatic_states": false,
+        "encoder": null,
+        "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/switchProfile.png",
+        "name": "Switch Profile",
+        "plugin": "com.amansprojects.starterpack.sdPlugin",
+        "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/switchProfile.html",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/switchProfile.png",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 13,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Ir a Mando",
+        "uuid": "com.amansprojects.starterpack.switchprofile",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.10.0",
+      "current_state": 0,
+      "settings": {
+        "anticlockwise": "",
+        "clockwise": "",
+        "device": "d6-355499441494-AMPGD6",
+        "profile": "Default"
+      },
+      "states": [
+        {
+          "alignment": "middle",
+          "background_colour": "#facc15",
+          "colour": "#000000",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
           "image_override": null,
@@ -539,143 +742,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "►►",
-          "text_override": null,
-          "underline": false
-        }
-      ]
-    },
-    {
-      "action": {
-        "controllers": [
-          "Keypad",
-          "Encoder"
-        ],
-        "disable_automatic_states": false,
-        "encoder": null,
-        "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-        "name": "Run Command",
-        "plugin": "com.amansprojects.starterpack.sdPlugin",
-        "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/runCommand.html",
-        "states": [
-          {
-            "alignment": "middle",
-            "background_colour": "#000000",
-            "colour": "#FFFFFF",
-            "family": "Liberation Sans",
-            "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-            "image_override": null,
-            "image_scale": 100,
-            "name": "",
-            "show": true,
-            "size": 13,
-            "stroke_colour": "#000000",
-            "stroke_size": 3,
-            "style": "Regular",
-            "text": "",
-            "text_override": null,
-            "underline": false
-          }
-        ],
-        "supported_in_multi_actions": true,
-        "tooltip": "Buscador",
-        "uuid": "com.amansprojects.starterpack.runcommand",
-        "visible_in_action_list": true
-      },
-      "children": null,
-      "context": "Keypad.8.0",
-      "current_state": 0,
-      "settings": {
-        "down": "noctalia msg panel-toggle launcher",
-        "file": "",
-        "rotate": "",
-        "show": false,
-        "up": ""
-      },
-      "states": [
-        {
-          "alignment": "bottom",
-          "background_colour": "#374151",
-          "colour": "#FFFFFF",
-          "family": "Liberation Sans",
-          "image": "custom-icons/lupa.png",
-          "image_override": null,
-          "image_scale": 100,
-          "name": "",
-          "show": true,
-          "size": 11,
-          "stroke_colour": "#000000",
-          "stroke_size": 3,
-          "style": "Regular",
-          "text": "Super",
-          "text_override": null,
-          "underline": false
-        }
-      ]
-    },
-    {
-      "action": {
-        "controllers": [
-          "Keypad",
-          "Encoder"
-        ],
-        "disable_automatic_states": false,
-        "encoder": null,
-        "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-        "name": "Run Command",
-        "plugin": "com.amansprojects.starterpack.sdPlugin",
-        "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/runCommand.html",
-        "states": [
-          {
-            "alignment": "middle",
-            "background_colour": "#000000",
-            "colour": "#FFFFFF",
-            "family": "Liberation Sans",
-            "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-            "image_override": null,
-            "image_scale": 100,
-            "name": "",
-            "show": true,
-            "size": 13,
-            "stroke_colour": "#000000",
-            "stroke_size": 3,
-            "style": "Regular",
-            "text": "",
-            "text_override": null,
-            "underline": false
-          }
-        ],
-        "supported_in_multi_actions": true,
-        "tooltip": "Emoji",
-        "uuid": "com.amansprojects.starterpack.runcommand",
-        "visible_in_action_list": true
-      },
-      "children": null,
-      "context": "Keypad.9.0",
-      "current_state": 0,
-      "settings": {
-        "down": "noctalia msg panel-toggle launcher /emo",
-        "file": "",
-        "rotate": "",
-        "show": false,
-        "up": ""
-      },
-      "states": [
-        {
-          "alignment": "bottom",
-          "background_colour": "#374151",
-          "colour": "#FFFFFF",
-          "family": "Liberation Sans",
-          "image": "custom-icons/emoji.png",
-          "image_override": null,
-          "image_scale": 100,
-          "name": "",
-          "show": true,
-          "size": 11,
-          "stroke_colour": "#000000",
-          "stroke_size": 3,
-          "style": "Regular",
-          "text": "Super+.",
+          "text": "Mando",
           "text_override": null,
           "underline": false
         }
@@ -719,19 +786,19 @@
         "visible_in_action_list": true
       },
       "children": null,
-      "context": "Keypad.10.0",
+      "context": "Keypad.11.0",
       "current_state": 0,
       "settings": {
         "anticlockwise": "",
         "clockwise": "",
         "device": "d6-355499441494-AMPGD6",
-        "profile": "Default"
+        "profile": "Diario"
       },
       "states": [
         {
           "alignment": "middle",
-          "background_colour": "#facc15",
-          "colour": "#000000",
+          "background_colour": "#3f3f46",
+          "colour": "#FFFFFF",
           "family": "Liberation Sans",
           "image": "custom-icons/_nada.png",
           "image_override": null,
@@ -786,7 +853,7 @@
         "visible_in_action_list": true
       },
       "children": null,
-      "context": "Keypad.11.0",
+      "context": "Keypad.12.0",
       "current_state": 0,
       "settings": {
         "anticlockwise": "",
@@ -853,7 +920,7 @@
         "visible_in_action_list": true
       },
       "children": null,
-      "context": "Keypad.12.0",
+      "context": "Keypad.13.0",
       "current_state": 0,
       "settings": {
         "anticlockwise": "",
@@ -877,74 +944,6 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Contenido",
-          "text_override": null,
-          "underline": false
-        }
-      ]
-    },
-    {
-      "action": {
-        "controllers": [
-          "Keypad",
-          "Encoder"
-        ],
-        "disable_automatic_states": false,
-        "encoder": null,
-        "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-        "name": "Run Command",
-        "plugin": "com.amansprojects.starterpack.sdPlugin",
-        "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/runCommand.html",
-        "states": [
-          {
-            "alignment": "middle",
-            "background_colour": "#000000",
-            "colour": "#FFFFFF",
-            "family": "Liberation Sans",
-            "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-            "image_override": null,
-            "image_scale": 100,
-            "name": "",
-            "show": true,
-            "size": 13,
-            "stroke_colour": "#000000",
-            "stroke_size": 3,
-            "style": "Regular",
-            "text": "",
-            "text_override": null,
-            "underline": false
-          }
-        ],
-        "supported_in_multi_actions": true,
-        "tooltip": "Captura región",
-        "uuid": "com.amansprojects.starterpack.runcommand",
-        "visible_in_action_list": true
-      },
-      "children": null,
-      "context": "Keypad.13.0",
-      "current_state": 0,
-      "settings": {
-        "down": "noctalia msg screenshot-region",
-        "file": "",
-        "rotate": "",
-        "show": false,
-        "up": ""
-      },
-      "states": [
-        {
-          "alignment": "bottom",
-          "background_colour": "#374151",
-          "colour": "#FFFFFF",
-          "family": "Liberation Sans",
-          "image": "custom-icons/captura.png",
-          "image_override": null,
-          "image_scale": 100,
-          "name": "",
-          "show": true,
-          "size": 11,
-          "stroke_colour": "#000000",
-          "stroke_size": 3,
-          "style": "Regular",
-          "text": "Print",
           "text_override": null,
           "underline": false
         }

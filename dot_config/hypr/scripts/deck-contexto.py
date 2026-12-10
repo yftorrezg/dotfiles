@@ -46,6 +46,8 @@ def main():
                 eventos.recv(65536)
         try:
             deseado = (pagina_actual(), opendeck_pid())
+            if FIJADO.exists() and enviado:  # al soltarla hay que volver a mandar la que toque
+                enviado = (None, enviado[1])
             if deseado != enviado and deseado[1] and not FIJADO.exists():
                 if enviado is None or deseado[1] != enviado[1]:
                     time.sleep(3)  # OpenDeck recién abierto: dejar que cargue los decks

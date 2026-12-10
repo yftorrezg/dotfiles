@@ -714,7 +714,7 @@
           }
         ],
         "supported_in_multi_actions": true,
-        "tooltip": "Ir a Diario",
+        "tooltip": "Ir a Mando",
         "uuid": "com.amansprojects.starterpack.switchprofile",
         "visible_in_action_list": true
       },
@@ -726,6 +726,73 @@
         "clockwise": "",
         "device": "d6-355499441494-AMPGD6",
         "profile": "Default"
+      },
+      "states": [
+        {
+          "alignment": "middle",
+          "background_colour": "#3f3f46",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "custom-icons/_nada.png",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 13,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "Mando",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad",
+          "Encoder"
+        ],
+        "disable_automatic_states": false,
+        "encoder": null,
+        "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/switchProfile.png",
+        "name": "Switch Profile",
+        "plugin": "com.amansprojects.starterpack.sdPlugin",
+        "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/switchProfile.html",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/switchProfile.png",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 13,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "Ir a Diario",
+        "uuid": "com.amansprojects.starterpack.switchprofile",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.11.0",
+      "current_state": 0,
+      "settings": {
+        "anticlockwise": "",
+        "clockwise": "",
+        "device": "d6-355499441494-AMPGD6",
+        "profile": "Diario"
       },
       "states": [
         {
@@ -786,7 +853,7 @@
         "visible_in_action_list": true
       },
       "children": null,
-      "context": "Keypad.11.0",
+      "context": "Keypad.12.0",
       "current_state": 0,
       "settings": {
         "anticlockwise": "",
@@ -853,7 +920,7 @@
         "visible_in_action_list": true
       },
       "children": null,
-      "context": "Keypad.12.0",
+      "context": "Keypad.13.0",
       "current_state": 0,
       "settings": {
         "anticlockwise": "",
@@ -877,74 +944,6 @@
           "stroke_size": 3,
           "style": "Regular",
           "text": "Contenido",
-          "text_override": null,
-          "underline": false
-        }
-      ]
-    },
-    {
-      "action": {
-        "controllers": [
-          "Keypad",
-          "Encoder"
-        ],
-        "disable_automatic_states": false,
-        "encoder": null,
-        "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-        "name": "Run Command",
-        "plugin": "com.amansprojects.starterpack.sdPlugin",
-        "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/runCommand.html",
-        "states": [
-          {
-            "alignment": "middle",
-            "background_colour": "#000000",
-            "colour": "#FFFFFF",
-            "family": "Liberation Sans",
-            "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-            "image_override": null,
-            "image_scale": 100,
-            "name": "",
-            "show": true,
-            "size": 13,
-            "stroke_colour": "#000000",
-            "stroke_size": 3,
-            "style": "Regular",
-            "text": "",
-            "text_override": null,
-            "underline": false
-          }
-        ],
-        "supported_in_multi_actions": true,
-        "tooltip": "Captura región",
-        "uuid": "com.amansprojects.starterpack.runcommand",
-        "visible_in_action_list": true
-      },
-      "children": null,
-      "context": "Keypad.13.0",
-      "current_state": 0,
-      "settings": {
-        "down": "noctalia msg screenshot-region",
-        "file": "",
-        "rotate": "",
-        "show": false,
-        "up": ""
-      },
-      "states": [
-        {
-          "alignment": "bottom",
-          "background_colour": "#374151",
-          "colour": "#FFFFFF",
-          "family": "Liberation Sans",
-          "image": "custom-icons/captura.png",
-          "image_override": null,
-          "image_scale": 100,
-          "name": "",
-          "show": true,
-          "size": 11,
-          "stroke_colour": "#000000",
-          "stroke_size": 3,
-          "style": "Regular",
-          "text": "Print",
           "text_override": null,
           "underline": false
         }

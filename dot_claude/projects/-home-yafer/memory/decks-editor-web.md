@@ -19,3 +19,7 @@ Código en GitHub (público): https://github.com/yftorrezg/deck-web — en la la
 09/12: XL IA-OpenCode/IA-Claude/Shell reordenados según su uso (sin Enter/copiar/pegar: lo hace con teclado).
 En `deck-tecla.py`, «…» en el texto = escribe y espera. En OpenCode undo/redo/compact van por Ctrl+X U/R/C:
 en sesión vacía el slash está oculto y Enter ejecutaría `/update`.
+
+10/12: XL dinámico (aprobado): 32 teclas por programa, mando en D6/Mirabox; entrega 1 hecha (Navegador, Editor,
+Notas, Prompts, Ventas), faltan 2 (mpv, fotos, Dolphin, apuntes) y 3 (OBS, Kdenlive, GIMP, Blender) tras probar.
+Los textos de Ventas (datos de contacto) solo en deck.json/web, nunca en el repo público.

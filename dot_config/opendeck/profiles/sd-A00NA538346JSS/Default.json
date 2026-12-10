@@ -1636,610 +1636,22 @@
     {
       "action": {
         "controllers": [
-          "Keypad"
-        ],
-        "disable_automatic_states": false,
-        "encoder": null,
-        "icon": "opendeck/multi-action.png",
-        "name": "Multi Action",
-        "plugin": "opendeck",
-        "property_inspector": "",
-        "states": [
-          {
-            "alignment": "middle",
-            "background_colour": "#000000",
-            "colour": "#FFFFFF",
-            "family": "Liberation Sans",
-            "image": "opendeck/multi-action.png",
-            "image_override": null,
-            "image_scale": 100,
-            "name": "",
-            "show": true,
-            "size": 13,
-            "stroke_colour": "#000000",
-            "stroke_size": 3,
-            "style": "Regular",
-            "text": "Modo\nCódigo",
-            "text_override": null,
-            "underline": false
-          }
-        ],
-        "supported_in_multi_actions": false,
-        "tooltip": "Abre el centro de estudio y el panel Mis cursos",
-        "uuid": "opendeck.multiaction",
-        "visible_in_action_list": true
-      },
-      "children": [
-        {
-          "action": {
-            "controllers": [
-              "Keypad"
-            ],
-            "disable_automatic_states": false,
-            "encoder": null,
-            "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-            "name": "Run Command",
-            "plugin": "com.amansprojects.starterpack.sdPlugin",
-            "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/runCommand.html",
-            "states": [
-              {
-                "alignment": "middle",
-                "background_colour": "#000000",
-                "colour": "#FFFFFF",
-                "family": "Liberation Sans",
-                "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-                "image_override": null,
-                "image_scale": 100,
-                "name": "",
-                "show": true,
-                "size": 13,
-                "stroke_colour": "#000000",
-                "stroke_size": 3,
-                "style": "Regular",
-                "text": "",
-                "text_override": null,
-                "underline": false
-              }
-            ],
-            "supported_in_multi_actions": true,
-            "tooltip": "uwsm app -- python3 /home/yafer/.config/hypr/scripts/estudia",
-            "uuid": "com.amansprojects.starterpack.runcommand",
-            "visible_in_action_list": true
-          },
-          "children": null,
-          "context": "MultiAction.24.0",
-          "current_state": 0,
-          "settings": {
-            "down": "uwsm app -- python3 /home/yafer/.config/hypr/scripts/estudiar.py",
-            "file": "",
-            "rotate": "",
-            "show": false,
-            "up": ""
-          },
-          "states": [
-            {
-              "alignment": "middle",
-              "background_colour": "#000000",
-              "colour": "#FFFFFF",
-              "family": "Liberation Sans",
-              "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-              "image_override": null,
-              "image_scale": 100,
-              "name": "",
-              "show": true,
-              "size": 13,
-              "stroke_colour": "#000000",
-              "stroke_size": 3,
-              "style": "Regular",
-              "text": "",
-              "text_override": null,
-              "underline": false
-            }
-          ]
-        },
-        {
-          "action": {
-            "controllers": [
-              "Keypad"
-            ],
-            "disable_automatic_states": false,
-            "encoder": null,
-            "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-            "name": "Run Command",
-            "plugin": "com.amansprojects.starterpack.sdPlugin",
-            "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/runCommand.html",
-            "states": [
-              {
-                "alignment": "middle",
-                "background_colour": "#000000",
-                "colour": "#FFFFFF",
-                "family": "Liberation Sans",
-                "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-                "image_override": null,
-                "image_scale": 100,
-                "name": "",
-                "show": true,
-                "size": 13,
-                "stroke_colour": "#000000",
-                "stroke_size": 3,
-                "style": "Regular",
-                "text": "",
-                "text_override": null,
-                "underline": false
-              }
-            ],
-            "supported_in_multi_actions": true,
-            "tooltip": "uwsm app -- python3 /home/yafer/.config/hypr/scripts/abrir-m",
-            "uuid": "com.amansprojects.starterpack.runcommand",
-            "visible_in_action_list": true
-          },
-          "children": null,
-          "context": "MultiAction.24.1",
-          "current_state": 0,
-          "settings": {
-            "down": "uwsm app -- python3 /home/yafer/.config/hypr/scripts/abrir-markdown.py \"/home/yafer/Vídeos/Mis cursos.md\"",
-            "file": "",
-            "rotate": "",
-            "show": false,
-            "up": ""
-          },
-          "states": [
-            {
-              "alignment": "middle",
-              "background_colour": "#000000",
-              "colour": "#FFFFFF",
-              "family": "Liberation Sans",
-              "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-              "image_override": null,
-              "image_scale": 100,
-              "name": "",
-              "show": true,
-              "size": 13,
-              "stroke_colour": "#000000",
-              "stroke_size": 3,
-              "style": "Regular",
-              "text": "",
-              "text_override": null,
-              "underline": false
-            }
-          ]
-        }
-      ],
-      "context": "Keypad.24.0",
-      "current_state": 0,
-      "settings": {},
-      "states": [
-        {
-          "alignment": "middle",
-          "background_colour": "#15803d",
-          "colour": "#FFFFFF",
-          "family": "Liberation Sans",
-          "image": "custom-icons/_nada.png",
-          "image_override": null,
-          "image_scale": 100,
-          "name": "",
-          "show": true,
-          "size": 13,
-          "stroke_colour": "#000000",
-          "stroke_size": 3,
-          "style": "Regular",
-          "text": "Modo\nEstudio",
-          "text_override": null,
-          "underline": false
-        }
-      ]
-    },
-    {
-      "action": {
-        "controllers": [
-          "Keypad"
-        ],
-        "disable_automatic_states": false,
-        "encoder": null,
-        "icon": "opendeck/multi-action.png",
-        "name": "Multi Action",
-        "plugin": "opendeck",
-        "property_inspector": "",
-        "states": [
-          {
-            "alignment": "middle",
-            "background_colour": "#000000",
-            "colour": "#FFFFFF",
-            "family": "Liberation Sans",
-            "image": "opendeck/multi-action.png",
-            "image_override": null,
-            "image_scale": 100,
-            "name": "",
-            "show": true,
-            "size": 13,
-            "stroke_colour": "#000000",
-            "stroke_size": 3,
-            "style": "Regular",
-            "text": "Modo\nCódigo",
-            "text_override": null,
-            "underline": false
-          }
-        ],
-        "supported_in_multi_actions": false,
-        "tooltip": "VS Code + terminal en ~/Documentos/aprender",
-        "uuid": "opendeck.multiaction",
-        "visible_in_action_list": true
-      },
-      "children": [
-        {
-          "action": {
-            "controllers": [
-              "Keypad"
-            ],
-            "disable_automatic_states": false,
-            "encoder": null,
-            "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-            "name": "Run Command",
-            "plugin": "com.amansprojects.starterpack.sdPlugin",
-            "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/runCommand.html",
-            "states": [
-              {
-                "alignment": "middle",
-                "background_colour": "#000000",
-                "colour": "#FFFFFF",
-                "family": "Liberation Sans",
-                "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-                "image_override": null,
-                "image_scale": 100,
-                "name": "",
-                "show": true,
-                "size": 13,
-                "stroke_colour": "#000000",
-                "stroke_size": 3,
-                "style": "Regular",
-                "text": "",
-                "text_override": null,
-                "underline": false
-              }
-            ],
-            "supported_in_multi_actions": true,
-            "tooltip": "uwsm app -- code /home/yafer/Documentos/aprender",
-            "uuid": "com.amansprojects.starterpack.runcommand",
-            "visible_in_action_list": true
-          },
-          "children": null,
-          "context": "MultiAction.25.0",
-          "current_state": 0,
-          "settings": {
-            "down": "uwsm app -- code /home/yafer/Documentos/aprender",
-            "file": "",
-            "rotate": "",
-            "show": false,
-            "up": ""
-          },
-          "states": [
-            {
-              "alignment": "middle",
-              "background_colour": "#000000",
-              "colour": "#FFFFFF",
-              "family": "Liberation Sans",
-              "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-              "image_override": null,
-              "image_scale": 100,
-              "name": "",
-              "show": true,
-              "size": 13,
-              "stroke_colour": "#000000",
-              "stroke_size": 3,
-              "style": "Regular",
-              "text": "",
-              "text_override": null,
-              "underline": false
-            }
-          ]
-        },
-        {
-          "action": {
-            "controllers": [
-              "Keypad"
-            ],
-            "disable_automatic_states": false,
-            "encoder": null,
-            "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-            "name": "Run Command",
-            "plugin": "com.amansprojects.starterpack.sdPlugin",
-            "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/runCommand.html",
-            "states": [
-              {
-                "alignment": "middle",
-                "background_colour": "#000000",
-                "colour": "#FFFFFF",
-                "family": "Liberation Sans",
-                "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-                "image_override": null,
-                "image_scale": 100,
-                "name": "",
-                "show": true,
-                "size": 13,
-                "stroke_colour": "#000000",
-                "stroke_size": 3,
-                "style": "Regular",
-                "text": "",
-                "text_override": null,
-                "underline": false
-              }
-            ],
-            "supported_in_multi_actions": true,
-            "tooltip": "uwsm app -- kitty --directory /home/yafer/Documentos/aprende",
-            "uuid": "com.amansprojects.starterpack.runcommand",
-            "visible_in_action_list": true
-          },
-          "children": null,
-          "context": "MultiAction.25.1",
-          "current_state": 0,
-          "settings": {
-            "down": "uwsm app -- kitty --directory /home/yafer/Documentos/aprender",
-            "file": "",
-            "rotate": "",
-            "show": false,
-            "up": ""
-          },
-          "states": [
-            {
-              "alignment": "middle",
-              "background_colour": "#000000",
-              "colour": "#FFFFFF",
-              "family": "Liberation Sans",
-              "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-              "image_override": null,
-              "image_scale": 100,
-              "name": "",
-              "show": true,
-              "size": 13,
-              "stroke_colour": "#000000",
-              "stroke_size": 3,
-              "style": "Regular",
-              "text": "",
-              "text_override": null,
-              "underline": false
-            }
-          ]
-        }
-      ],
-      "context": "Keypad.25.0",
-      "current_state": 0,
-      "settings": {},
-      "states": [
-        {
-          "alignment": "middle",
-          "background_colour": "#115e59",
-          "colour": "#FFFFFF",
-          "family": "Liberation Sans",
-          "image": "custom-icons/_nada.png",
-          "image_override": null,
-          "image_scale": 100,
-          "name": "",
-          "show": true,
-          "size": 13,
-          "stroke_colour": "#000000",
-          "stroke_size": 3,
-          "style": "Regular",
-          "text": "Modo\nCódigo",
-          "text_override": null,
-          "underline": false
-        }
-      ]
-    },
-    {
-      "action": {
-        "controllers": [
-          "Keypad"
-        ],
-        "disable_automatic_states": false,
-        "encoder": null,
-        "icon": "opendeck/multi-action.png",
-        "name": "Multi Action",
-        "plugin": "opendeck",
-        "property_inspector": "",
-        "states": [
-          {
-            "alignment": "middle",
-            "background_colour": "#000000",
-            "colour": "#FFFFFF",
-            "family": "Liberation Sans",
-            "image": "opendeck/multi-action.png",
-            "image_override": null,
-            "image_scale": 100,
-            "name": "",
-            "show": true,
-            "size": 13,
-            "stroke_colour": "#000000",
-            "stroke_size": 3,
-            "style": "Regular",
-            "text": "Modo\nCódigo",
-            "text_override": null,
-            "underline": false
-          }
-        ],
-        "supported_in_multi_actions": false,
-        "tooltip": "Buenos días",
-        "uuid": "opendeck.multiaction",
-        "visible_in_action_list": true
-      },
-      "children": [
-        {
-          "action": {
-            "controllers": [
-              "Keypad"
-            ],
-            "disable_automatic_states": false,
-            "encoder": null,
-            "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-            "name": "Run Command",
-            "plugin": "com.amansprojects.starterpack.sdPlugin",
-            "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/runCommand.html",
-            "states": [
-              {
-                "alignment": "middle",
-                "background_colour": "#000000",
-                "colour": "#FFFFFF",
-                "family": "Liberation Sans",
-                "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-                "image_override": null,
-                "image_scale": 100,
-                "name": "",
-                "show": true,
-                "size": 13,
-                "stroke_colour": "#000000",
-                "stroke_size": 3,
-                "style": "Regular",
-                "text": "",
-                "text_override": null,
-                "underline": false
-              }
-            ],
-            "supported_in_multi_actions": true,
-            "tooltip": "uwsm app -- brave --new-window \"https://mail.google.com\"",
-            "uuid": "com.amansprojects.starterpack.runcommand",
-            "visible_in_action_list": true
-          },
-          "children": null,
-          "context": "MultiAction.26.0",
-          "current_state": 0,
-          "settings": {
-            "down": "uwsm app -- brave --new-window \"https://mail.google.com\"",
-            "file": "",
-            "rotate": "",
-            "show": false,
-            "up": ""
-          },
-          "states": [
-            {
-              "alignment": "middle",
-              "background_colour": "#000000",
-              "colour": "#FFFFFF",
-              "family": "Liberation Sans",
-              "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-              "image_override": null,
-              "image_scale": 100,
-              "name": "",
-              "show": true,
-              "size": 13,
-              "stroke_colour": "#000000",
-              "stroke_size": 3,
-              "style": "Regular",
-              "text": "",
-              "text_override": null,
-              "underline": false
-            }
-          ]
-        },
-        {
-          "action": {
-            "controllers": [
-              "Keypad"
-            ],
-            "disable_automatic_states": false,
-            "encoder": null,
-            "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-            "name": "Run Command",
-            "plugin": "com.amansprojects.starterpack.sdPlugin",
-            "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/runCommand.html",
-            "states": [
-              {
-                "alignment": "middle",
-                "background_colour": "#000000",
-                "colour": "#FFFFFF",
-                "family": "Liberation Sans",
-                "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-                "image_override": null,
-                "image_scale": 100,
-                "name": "",
-                "show": true,
-                "size": 13,
-                "stroke_colour": "#000000",
-                "stroke_size": 3,
-                "style": "Regular",
-                "text": "",
-                "text_override": null,
-                "underline": false
-              }
-            ],
-            "supported_in_multi_actions": true,
-            "tooltip": "uwsm app -- brave --new-window \"https://drive.google.com\"",
-            "uuid": "com.amansprojects.starterpack.runcommand",
-            "visible_in_action_list": true
-          },
-          "children": null,
-          "context": "MultiAction.26.1",
-          "current_state": 0,
-          "settings": {
-            "down": "uwsm app -- brave --new-window \"https://drive.google.com\"",
-            "file": "",
-            "rotate": "",
-            "show": false,
-            "up": ""
-          },
-          "states": [
-            {
-              "alignment": "middle",
-              "background_colour": "#000000",
-              "colour": "#FFFFFF",
-              "family": "Liberation Sans",
-              "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-              "image_override": null,
-              "image_scale": 100,
-              "name": "",
-              "show": true,
-              "size": 13,
-              "stroke_colour": "#000000",
-              "stroke_size": 3,
-              "style": "Regular",
-              "text": "",
-              "text_override": null,
-              "underline": false
-            }
-          ]
-        }
-      ],
-      "context": "Keypad.26.0",
-      "current_state": 0,
-      "settings": {},
-      "states": [
-        {
-          "alignment": "middle",
-          "background_colour": "#1d4ed8",
-          "colour": "#FFFFFF",
-          "family": "Liberation Sans",
-          "image": "custom-icons/_nada.png",
-          "image_override": null,
-          "image_scale": 100,
-          "name": "",
-          "show": true,
-          "size": 13,
-          "stroke_colour": "#000000",
-          "stroke_size": 3,
-          "style": "Regular",
-          "text": "Buenos\ndías",
-          "text_override": null,
-          "underline": false
-        }
-      ]
-    },
-    {
-      "action": {
-        "controllers": [
           "Keypad",
           "Encoder"
         ],
         "disable_automatic_states": false,
         "encoder": null,
-        "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-        "name": "Run Command",
+        "icon": "custom-icons/numero-1.png",
+        "name": "Simulate Input",
         "plugin": "com.amansprojects.starterpack.sdPlugin",
-        "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/runCommand.html",
+        "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/inputSimulation.html",
         "states": [
           {
             "alignment": "middle",
             "background_colour": "#000000",
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
-            "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image": "custom-icons/numero-1.png",
             "image_override": null,
             "image_scale": 100,
             "name": "",
@@ -2254,27 +1666,227 @@
           }
         ],
         "supported_in_multi_actions": true,
-        "tooltip": "Mic",
-        "uuid": "com.amansprojects.starterpack.runcommand",
+        "tooltip": "1 Redes",
+        "uuid": "com.amansprojects.starterpack.inputsimulation",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.24.0",
+      "current_state": 0,
+      "settings": {
+        "anticlockwise": "",
+        "clockwise": "",
+        "down": "[k(Super,Press),k(uni('1')),k(Super,Release)]",
+        "up": ""
+      },
+      "states": [
+        {
+          "alignment": "bottom",
+          "background_colour": "#334155",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "custom-icons/numero-1.png",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 11,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "Super+1\nRedes",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad",
+          "Encoder"
+        ],
+        "disable_automatic_states": false,
+        "encoder": null,
+        "icon": "custom-icons/numero-1.png",
+        "name": "Simulate Input",
+        "plugin": "com.amansprojects.starterpack.sdPlugin",
+        "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/inputSimulation.html",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "custom-icons/numero-1.png",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 13,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "2 Ocio",
+        "uuid": "com.amansprojects.starterpack.inputsimulation",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.25.0",
+      "current_state": 0,
+      "settings": {
+        "anticlockwise": "",
+        "clockwise": "",
+        "down": "[k(Super,Press),k(uni('2')),k(Super,Release)]",
+        "up": ""
+      },
+      "states": [
+        {
+          "alignment": "bottom",
+          "background_colour": "#334155",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "custom-icons/numero-2.png",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 11,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "Super+2\nOcio",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad",
+          "Encoder"
+        ],
+        "disable_automatic_states": false,
+        "encoder": null,
+        "icon": "custom-icons/numero-1.png",
+        "name": "Simulate Input",
+        "plugin": "com.amansprojects.starterpack.sdPlugin",
+        "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/inputSimulation.html",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "custom-icons/numero-1.png",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 13,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "3 Estudio",
+        "uuid": "com.amansprojects.starterpack.inputsimulation",
+        "visible_in_action_list": true
+      },
+      "children": null,
+      "context": "Keypad.26.0",
+      "current_state": 0,
+      "settings": {
+        "anticlockwise": "",
+        "clockwise": "",
+        "down": "[k(Super,Press),k(uni('3')),k(Super,Release)]",
+        "up": ""
+      },
+      "states": [
+        {
+          "alignment": "bottom",
+          "background_colour": "#334155",
+          "colour": "#FFFFFF",
+          "family": "Liberation Sans",
+          "image": "custom-icons/numero-3.png",
+          "image_override": null,
+          "image_scale": 100,
+          "name": "",
+          "show": true,
+          "size": 11,
+          "stroke_colour": "#000000",
+          "stroke_size": 3,
+          "style": "Regular",
+          "text": "Super+3\nEstudio",
+          "text_override": null,
+          "underline": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "controllers": [
+          "Keypad",
+          "Encoder"
+        ],
+        "disable_automatic_states": false,
+        "encoder": null,
+        "icon": "custom-icons/numero-1.png",
+        "name": "Simulate Input",
+        "plugin": "com.amansprojects.starterpack.sdPlugin",
+        "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/inputSimulation.html",
+        "states": [
+          {
+            "alignment": "middle",
+            "background_colour": "#000000",
+            "colour": "#FFFFFF",
+            "family": "Liberation Sans",
+            "image": "custom-icons/numero-1.png",
+            "image_override": null,
+            "image_scale": 100,
+            "name": "",
+            "show": true,
+            "size": 13,
+            "stroke_colour": "#000000",
+            "stroke_size": 3,
+            "style": "Regular",
+            "text": "",
+            "text_override": null,
+            "underline": false
+          }
+        ],
+        "supported_in_multi_actions": true,
+        "tooltip": "4 Práctica",
+        "uuid": "com.amansprojects.starterpack.inputsimulation",
         "visible_in_action_list": true
       },
       "children": null,
       "context": "Keypad.27.0",
       "current_state": 0,
       "settings": {
-        "down": "noctalia msg mic-mute",
-        "file": "",
-        "rotate": "",
-        "show": false,
+        "anticlockwise": "",
+        "clockwise": "",
+        "down": "[k(Super,Press),k(uni('4')),k(Super,Release)]",
         "up": ""
       },
       "states": [
         {
           "alignment": "bottom",
-          "background_colour": "#0e7490",
+          "background_colour": "#334155",
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
-          "image": "custom-icons/microphone.png",
+          "image": "custom-icons/numero-4.png",
           "image_override": null,
           "image_scale": 100,
           "name": "",
@@ -2283,7 +1895,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Mic",
+          "text": "Super+4\nPráctica",
           "text_override": null,
           "underline": false
         }
@@ -2297,17 +1909,17 @@
         ],
         "disable_automatic_states": false,
         "encoder": null,
-        "icon": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
-        "name": "Run Command",
+        "icon": "custom-icons/numero-1.png",
+        "name": "Simulate Input",
         "plugin": "com.amansprojects.starterpack.sdPlugin",
-        "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/runCommand.html",
+        "property_inspector": "plugins/com.amansprojects.starterpack.sdPlugin/propertyInspector/inputSimulation.html",
         "states": [
           {
             "alignment": "middle",
             "background_colour": "#000000",
             "colour": "#FFFFFF",
             "family": "Liberation Sans",
-            "image": "plugins/com.amansprojects.starterpack.sdPlugin/icons/runCommand.png",
+            "image": "custom-icons/numero-1.png",
             "image_override": null,
             "image_scale": 100,
             "name": "",
@@ -2322,27 +1934,26 @@
           }
         ],
         "supported_in_multi_actions": true,
-        "tooltip": "Mute",
-        "uuid": "com.amansprojects.starterpack.runcommand",
+        "tooltip": "5 Claude",
+        "uuid": "com.amansprojects.starterpack.inputsimulation",
         "visible_in_action_list": true
       },
       "children": null,
       "context": "Keypad.28.0",
       "current_state": 0,
       "settings": {
-        "down": "noctalia msg volume-mute",
-        "file": "",
-        "rotate": "",
-        "show": false,
+        "anticlockwise": "",
+        "clockwise": "",
+        "down": "[k(Super,Press),k(uni('5')),k(Super,Release)]",
         "up": ""
       },
       "states": [
         {
           "alignment": "bottom",
-          "background_colour": "#0e7490",
+          "background_colour": "#334155",
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
-          "image": "custom-icons/volume-muted.png",
+          "image": "custom-icons/numero-5.png",
           "image_override": null,
           "image_scale": 100,
           "name": "",
@@ -2351,7 +1962,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Mute",
+          "text": "Super+5\nClaude",
           "text_override": null,
           "underline": false
         }
@@ -2390,7 +2001,7 @@
           }
         ],
         "supported_in_multi_actions": true,
-        "tooltip": "Vol−",
+        "tooltip": "Cerrar ventana",
         "uuid": "com.amansprojects.starterpack.runcommand",
         "visible_in_action_list": true
       },
@@ -2398,7 +2009,7 @@
       "context": "Keypad.29.0",
       "current_state": 0,
       "settings": {
-        "down": "noctalia msg volume-down",
+        "down": "hyprctl dispatch 'hl.dsp.window.close()'",
         "file": "",
         "rotate": "",
         "show": false,
@@ -2407,10 +2018,10 @@
       "states": [
         {
           "alignment": "bottom",
-          "background_colour": "#0e7490",
+          "background_colour": "#374151",
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
-          "image": "custom-icons/volume-low.png",
+          "image": "custom-icons/equis.png",
           "image_override": null,
           "image_scale": 100,
           "name": "",
@@ -2419,7 +2030,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Vol−",
+          "text": "Super+Q",
           "text_override": null,
           "underline": false
         }
@@ -2458,7 +2069,7 @@
           }
         ],
         "supported_in_multi_actions": true,
-        "tooltip": "Vol+",
+        "tooltip": "Pantalla completa",
         "uuid": "com.amansprojects.starterpack.runcommand",
         "visible_in_action_list": true
       },
@@ -2466,7 +2077,7 @@
       "context": "Keypad.30.0",
       "current_state": 0,
       "settings": {
-        "down": "noctalia msg volume-up",
+        "down": "hyprctl dispatch 'hl.dsp.window.fullscreen()'",
         "file": "",
         "rotate": "",
         "show": false,
@@ -2475,10 +2086,10 @@
       "states": [
         {
           "alignment": "bottom",
-          "background_colour": "#0e7490",
+          "background_colour": "#374151",
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
-          "image": "custom-icons/volume-high.png",
+          "image": "custom-icons/pantalla-completa.png",
           "image_override": null,
           "image_scale": 100,
           "name": "",
@@ -2487,7 +2098,7 @@
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Vol+",
+          "text": "Super+F",
           "text_override": null,
           "underline": false
         }
@@ -2526,7 +2137,7 @@
           }
         ],
         "supported_in_multi_actions": true,
-        "tooltip": "Apaga o enciende las pantallas de los 3 decks",
+        "tooltip": "Flotar/Mosaico",
         "uuid": "com.amansprojects.starterpack.runcommand",
         "visible_in_action_list": true
       },
@@ -2534,7 +2145,7 @@
       "context": "Keypad.31.0",
       "current_state": 0,
       "settings": {
-        "down": "python3 /home/yafer/.config/hypr/scripts/deck-tecla.py brillo",
+        "down": "hyprctl dispatch 'hl.dsp.window.float({ action = \"toggle\" })'",
         "file": "",
         "rotate": "",
         "show": false,
@@ -2542,20 +2153,20 @@
       },
       "states": [
         {
-          "alignment": "middle",
+          "alignment": "bottom",
           "background_colour": "#374151",
           "colour": "#FFFFFF",
           "family": "Liberation Sans",
-          "image": "custom-icons/_nada.png",
+          "image": "custom-icons/flotar.png",
           "image_override": null,
           "image_scale": 100,
           "name": "",
           "show": true,
-          "size": 13,
+          "size": 11,
           "stroke_colour": "#000000",
           "stroke_size": 3,
           "style": "Regular",
-          "text": "Brillo\ndeck",
+          "text": "Super+Alt\n+Space",
           "text_override": null,
           "underline": false
         }

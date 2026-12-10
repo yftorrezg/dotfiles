@@ -11,6 +11,16 @@ ULTIMO_PANEL = RUNTIME / "deck-panel.json"  # último panel de kitty enfocado
 AJUSTES = Path.home() / ".config/opendeck/settings.json"
 XL = "sd-A00NA538346JSS"
 MODELO = Path.home() / "Documentos/StreamDeck/deck.json"  # lo edita la web de los decks
+# códigos de tecla de Linux (teclado US), para las teclas de tipo «atajo»
+MODIFICADORES = {"ctrl": 29, "shift": 42, "alt": 56, "super": 125}
+CODIGOS = {
+    **dict(zip("1234567890", range(2, 12))), **dict(zip("qwertyuiop", range(16, 26))),
+    **dict(zip("asdfghjkl", range(30, 39))), **dict(zip("zxcvbnm", range(44, 51))),
+    **{f"f{i}": 58 + i for i in range(1, 11)}, "f11": 87, "f12": 88,
+    "escape": 1, "-": 12, "=": 13, "backspace": 14, "tab": 15, "[": 26, "]": 27, "enter": 28, ";": 39, "'": 40,
+    "`": 41, "\\": 43, ",": 51, ".": 52, "/": 53, "space": 57, "home": 102, "up": 103, "pageup": 104, "left": 105,
+    "right": 106, "end": 107, "down": 108, "pagedown": 109, "insert": 110, "delete": 111,
+}
 # si no hay deck.json (otro equipo), estas son las páginas que aparecen solas
 PROCESOS = {"claude": "IA-Claude", "opencode": "IA-OpenCode", ".opencode": "IA-OpenCode", "codex": "IA-Codex"}
 
