@@ -7,7 +7,7 @@
   deck-tecla.py shell <comando …>                               lo escribe en una terminal sin agente
                                                                 (con «…» no pulsa Enter: completas ahí)
   deck-tecla.py kitty <panel-derecha|panel-abajo|foco-izquierda|foco-derecha|ampliar|zoom-mas|zoom-menos|pestana|ventana|cerrar>
-  deck-tecla.py fijar | general | brillo
+  deck-tecla.py historial | fijar | general | brillo
 """
 import re
 import sys
@@ -80,6 +80,14 @@ def shell(*args):
     escribir(p, " ".join(args))
 
 
+def historial():
+    p = destino()
+    if p["agente"]:
+        avisar(f"Aquí está {p['agente']}: esa tecla es para la terminal.")
+        return
+    teclas(p, "ctrl+r")  # buscador de historial del shell
+
+
 def kitty(accion):
     p = destino()
     yo = f"id:{p['id']}"
@@ -110,6 +118,8 @@ def main():
         agente(*args)
     elif orden == "shell":
         shell(*args)
+    elif orden == "historial":
+        historial()
     elif orden == "kitty":
         kitty(*args)
     elif orden == "fijar":
