@@ -23,3 +23,4 @@ en sesión vacía el slash está oculto y Enter ejecutaría `/update`.
 10/12: XL dinámico (aprobado): 32 teclas por programa, mando en D6/Mirabox; entrega 1 hecha (Navegador, Editor,
 Notas, Prompts, Ventas), faltan 2 (mpv, fotos, Dolphin, apuntes) y 3 (OBS, Kdenlive, GIMP, Blender) tras probar.
 Los textos de Ventas (datos de contacto) solo en deck.json/web, nunca en el repo público.
+El usuario quitó la página Navegador: ya se sabe esos atajos de teclado. Poner en los decks lo que no tenga memorizado.
