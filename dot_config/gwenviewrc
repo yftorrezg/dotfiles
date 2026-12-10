@@ -12,26 +12,26 @@ ThumbnailSplitterSizes=764,220
 MenuBar=Disabled
 
 [Recent Files]
-File1[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Pictures/WhatsApp/IMG-20250819-WA0049.jpg
-File10[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Pictures/WhatsApp/IMG-20250926-WA0135.jpg
-File2[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Pictures/WhatsApp/IMG-20250826-WA0059.jpg
-File3[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Pictures/WhatsApp/IMG-20250905-WA0096.jpg
-File4[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Pictures/WhatsApp/IMG-20250913-WA0087.jpg
-File5[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Pictures/WhatsApp/IMG-20250919-WA0033.jpg
-File6[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Pictures/WhatsApp/IMG-20250925-WA0000.jpg
-File7[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Pictures/WhatsApp/IMG-20250926-WA0132.jpg
-File8[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Pictures/WhatsApp/IMG-20250926-WA0133.jpg
-File9[$e]=mtp:/S24 Ultra de Fer/Almacenamiento interno/Pictures/WhatsApp/IMG-20250926-WA0134.jpg
-Name1[$e]=IMG-20250819-WA0049.jpg
-Name10[$e]=IMG-20250926-WA0135.jpg
-Name2[$e]=IMG-20250826-WA0059.jpg
-Name3[$e]=IMG-20250905-WA0096.jpg
-Name4[$e]=IMG-20250913-WA0087.jpg
-Name5[$e]=IMG-20250919-WA0033.jpg
-Name6[$e]=IMG-20250925-WA0000.jpg
-Name7[$e]=IMG-20250926-WA0132.jpg
-Name8[$e]=IMG-20250926-WA0133.jpg
-Name9[$e]=IMG-20250926-WA0134.jpg
+File1[$e]=/mnt/dahua/paola_v/IMG_20231130_145132.jpg
+File10[$e]=/mnt/dahua/paola_v/IMG_20231106_180013.jpg
+File2[$e]=/mnt/dahua/paola_v/IMG_20231130_145134.jpg
+File3[$e]=/mnt/dahua/paola_v/IMG_20231130_145136.jpg
+File4[$e]=/mnt/dahua/paola_v/IMG_20231130_145139.jpg
+File5[$e]=/mnt/dahua/paola_v/IMG-20231023-WA0129.jpg
+File6[$e]=/mnt/dahua/paola_v/captura_20261012_015915.png
+File7[$e]=/mnt/dahua/paola_v/captura_20261012_015947.png
+File8[$e]=/mnt/dahua/paola_v/captura_20261015_152022.png
+File9[$e]=/mnt/dahua/paola_v/IMG_20231106_175849.jpg
+Name1[$e]=IMG_20231130_145132.jpg
+Name10[$e]=IMG_20231106_180013.jpg
+Name2[$e]=IMG_20231130_145134.jpg
+Name3[$e]=IMG_20231130_145136.jpg
+Name4[$e]=IMG_20231130_145139.jpg
+Name5[$e]=IMG-20231023-WA0129.jpg
+Name6[$e]=captura_20261012_015915.png
+Name7[$e]=captura_20261012_015947.png
+Name8[$e]=captura_20261015_152022.png
+Name9[$e]=IMG_20231106_175849.jpg
 
 [SideBar]
 InformationSplitterSizes=219,256
