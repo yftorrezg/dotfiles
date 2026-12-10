@@ -27,3 +27,4 @@
 - [Decks: páginas por programa](decks-paginas-por-programa.md) — XL cambia solo con Claude/OpenCode/Codex/shell; siguen VS Code, multimedia, D6, Mirabox (C6 no se pulsa).
 - [Decks: etiquetas = comandos](decks-etiquetas-comandos.md) — en cada tecla el comando/atajo real, para memorizarlo.
 - [Editor web de los decks](decks-editor-web.md) — deck.json + deck-sync; publicada en yafer-decks.netlify.app; ojo dotsync pisa ediciones.
+- [deck-sync: revisar antes de aplicar](deck-sync-revisar-antes.md) — leer el diff completo, nunca «s» a ciegas.

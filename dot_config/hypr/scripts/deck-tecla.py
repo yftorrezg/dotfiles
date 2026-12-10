@@ -5,7 +5,8 @@
   deck-tecla.py agente <Claude|OpenCode|Codex> teclas ctrl+x n  pulsa esas teclas, una tras otra
   deck-tecla.py agente <…> captura                              captura una región y la pega
   deck-tecla.py shell <comando …>                               lo escribe en una terminal sin agente
-  deck-tecla.py kitty <panel-derecha|panel-abajo|foco-izquierda|foco-derecha|ampliar|pestana|ventana|cerrar>
+                                                                (con «…» no pulsa Enter: completas ahí)
+  deck-tecla.py kitty <panel-derecha|panel-abajo|foco-izquierda|foco-derecha|ampliar|zoom-mas|zoom-menos|pestana|ventana|cerrar>
   deck-tecla.py fijar | general | brillo
 """
 import re
@@ -13,7 +14,7 @@ import sys
 import time
 from pathlib import Path
 
-from deck_comun import (FIJADO, RUNTIME, alternar_brillo, avisar, correr, kitten, pagina, panel_destino)
+from deck_comun import (FIJADO, alternar_brillo, avisar, correr, kitten, pagina, panel_destino)
 
 SCRIPTS = Path(__file__).resolve().parent
 
@@ -47,10 +48,14 @@ def escribir(p, texto):
     if hay_dialogo(p):
         avisar("Hay una pregunta en pantalla: respóndela primero. No envié nada.")
         return
+    antes, falta, despues = texto.partition("…")  # «…» = escribe y espera a que completes ahí
     teclas(p, "ctrl+e", "ctrl+u")  # vacía la línea; se recupera con Ctrl+Y
-    kitten(p["pid"], "send-text", "--match", f"id:{p['id']}", "--", texto)
+    kitten(p["pid"], "send-text", "--match", f"id:{p['id']}", "--", antes + despues)
     time.sleep(0.15)  # Enter aparte: pegado al texto se toma como salto de línea
-    teclas(p, "enter")
+    if not falta:
+        teclas(p, "enter")
+    elif despues:
+        teclas(p, *["left"] * len(despues))
 
 
 def agente(nombre, tipo, *args):
@@ -75,17 +80,6 @@ def shell(*args):
     escribir(p, " ".join(args))
 
 
-def confirmar_cierre(p):
-    """Cerrar pide dos pulsaciones sobre el mismo panel en menos de 2 s."""
-    marca, clave = RUNTIME / "deck-cerrar", f"{p['pid']}:{p['id']}"
-    if marca.exists() and marca.read_text() == clave and time.time() - marca.stat().st_mtime < 2:
-        marca.unlink()
-        return True
-    marca.write_text(clave)
-    avisar("Pulsa otra vez para cerrar el panel.")
-    return False
-
-
 def kitty(accion):
     p = destino()
     yo = f"id:{p['id']}"
@@ -99,11 +93,14 @@ def kitty(accion):
         kitten(p["pid"], "action", "--match", yo, "neighboring_window", lado)
     elif accion == "ampliar":
         kitten(p["pid"], "action", "--match", yo, "toggle_layout", "stack")
+    elif accion.startswith("zoom-"):  # tamaño de letra, como Ctrl+Alt + = / - en kitty
+        paso = {"zoom-mas": "+0.5", "zoom-menos": "-0.5"}[accion]
+        kitten(p["pid"], "action", "--match", yo, "change_font_size", "all", paso)
     elif accion == "pestana":
         kitten(p["pid"], *abrir, "--type=tab")
     elif accion == "ventana":
         kitten(p["pid"], *abrir, "--type=os-window")
-    elif accion == "cerrar" and confirmar_cierre(p):
+    elif accion == "cerrar":
         kitten(p["pid"], "close-window", "--match", yo)
 
 

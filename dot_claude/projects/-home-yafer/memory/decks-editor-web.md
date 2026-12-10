@@ -15,3 +15,7 @@ Publicada el 09/12/2026 en https://yafer-decks.netlify.app (CLI vía `npx netlif
 **Cuidado con dotsync:** su timer hace `chezmoi apply --force` y pisó una edición mía hecha mientras corría; tras editar algo gestionado por chezmoi, `chezmoi re-add <ruta>` enseguida. Ver [[dotfiles-sync]].
 
 Código en GitHub (público): https://github.com/yftorrezg/deck-web — en la laptop: clonar, `npm install`, `npx netlify-cli login` + `link --name yafer-decks` para publicar. `deck.json` y `deck-sync` viven solo en la PC (no están en el repo ni en chezmoi, y `deck.json` tiene enlaces privados de Drive: no publicarlo). Desde fuera de casa las teclas se editan en la web y se aplican en la PC al volver.
+
+09/12: XL IA-OpenCode/IA-Claude/Shell reordenados según su uso (sin Enter/copiar/pegar: lo hace con teclado).
+En `deck-tecla.py`, «…» en el texto = escribe y espera. En OpenCode undo/redo/compact van por Ctrl+X U/R/C:
+en sesión vacía el slash está oculto y Enter ejecutaría `/update`.
