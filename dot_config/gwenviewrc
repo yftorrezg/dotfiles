@@ -12,26 +12,26 @@ ThumbnailSplitterSizes=764,220
 MenuBar=Disabled
 
 [Recent Files]
-File1[$e]=/mnt/dahua/paola_v/IMG_20231130_145132.jpg
-File10[$e]=/mnt/dahua/paola_v/IMG_20231106_180013.jpg
-File2[$e]=/mnt/dahua/paola_v/IMG_20231130_145134.jpg
-File3[$e]=/mnt/dahua/paola_v/IMG_20231130_145136.jpg
-File4[$e]=/mnt/dahua/paola_v/IMG_20231130_145139.jpg
-File5[$e]=/mnt/dahua/paola_v/IMG-20231023-WA0129.jpg
-File6[$e]=/mnt/dahua/paola_v/captura_20261012_015915.png
-File7[$e]=/mnt/dahua/paola_v/captura_20261012_015947.png
-File8[$e]=/mnt/dahua/paola_v/captura_20261015_152022.png
-File9[$e]=/mnt/dahua/paola_v/IMG_20231106_175849.jpg
-Name1[$e]=IMG_20231130_145132.jpg
-Name10[$e]=IMG_20231106_180013.jpg
-Name2[$e]=IMG_20231130_145134.jpg
-Name3[$e]=IMG_20231130_145136.jpg
-Name4[$e]=IMG_20231130_145139.jpg
-Name5[$e]=IMG-20231023-WA0129.jpg
-Name6[$e]=captura_20261012_015915.png
-Name7[$e]=captura_20261012_015947.png
-Name8[$e]=captura_20261015_152022.png
-Name9[$e]=IMG_20231106_175849.jpg
+File1[$e]=/mnt/dahua/paola_v/IMG_20231130_145134.jpg
+File10[$e]=$HOME/Imágenes/fer/yo-real/archivo pegado.png
+File2[$e]=/mnt/dahua/paola_v/IMG_20231130_145136.jpg
+File3[$e]=/mnt/dahua/paola_v/IMG_20231130_145139.jpg
+File4[$e]=/mnt/dahua/paola_v/IMG-20231023-WA0129.jpg
+File5[$e]=/mnt/dahua/paola_v/captura_20261012_015915.png
+File6[$e]=/mnt/dahua/paola_v/captura_20261012_015947.png
+File7[$e]=/mnt/dahua/paola_v/captura_20261015_152022.png
+File8[$e]=/mnt/dahua/paola_v/IMG_20231106_175849.jpg
+File9[$e]=/mnt/dahua/paola_v/IMG_20231106_180013.jpg
+Name1[$e]=IMG_20231130_145134.jpg
+Name10[$e]=archivo pegado.png
+Name2[$e]=IMG_20231130_145136.jpg
+Name3[$e]=IMG_20231130_145139.jpg
+Name4[$e]=IMG-20231023-WA0129.jpg
+Name5[$e]=captura_20261012_015915.png
+Name6[$e]=captura_20261012_015947.png
+Name7[$e]=captura_20261015_152022.png
+Name8[$e]=IMG_20231106_175849.jpg
+Name9[$e]=IMG_20231106_180013.jpg
 
 [SideBar]
 InformationSplitterSizes=219,256
