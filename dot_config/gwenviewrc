@@ -12,26 +12,26 @@ ThumbnailSplitterSizes=764,220
 MenuBar=Disabled
 
 [Recent Files]
-File1[$e]=/mnt/dahua/paola_v/captura_20261012_015915.png
-File10[$e]=$HOME/Imágenes/fer/yo-real/yafer2.png
-File2[$e]=/mnt/dahua/paola_v/captura_20261012_015947.png
-File3[$e]=/mnt/dahua/paola_v/captura_20261015_152022.png
-File4[$e]=/mnt/dahua/paola_v/IMG_20231106_175849.jpg
-File5[$e]=/mnt/dahua/paola_v/IMG_20231106_180013.jpg
-File6[$e]=$HOME/Imágenes/fer/yo-real/archivo pegado.png
-File7[$e]=$HOME/Imágenes/fer/yo-real/fer.png
-File8[$e]=$HOME/Imágenes/fer/yo-real/fer4.png
-File9[$e]=$HOME/Imágenes/fer/yo-real/yafer.png
-Name1[$e]=captura_20261012_015915.png
-Name10[$e]=yafer2.png
-Name2[$e]=captura_20261012_015947.png
-Name3[$e]=captura_20261015_152022.png
-Name4[$e]=IMG_20231106_175849.jpg
-Name5[$e]=IMG_20231106_180013.jpg
-Name6[$e]=archivo pegado.png
-Name7[$e]=fer.png
-Name8[$e]=fer4.png
-Name9[$e]=yafer.png
+File1[$e]=/mnt/dahua/paola_v/captura_20261015_152022.png
+File10[$e]=$HOME/GoogleDrive/produccionAudioVisual/Plantilla.png
+File2[$e]=/mnt/dahua/paola_v/IMG_20231106_175849.jpg
+File3[$e]=/mnt/dahua/paola_v/IMG_20231106_180013.jpg
+File4[$e]=$HOME/Imágenes/fer/yo-real/archivo pegado.png
+File5[$e]=$HOME/Imágenes/fer/yo-real/fer.png
+File6[$e]=$HOME/Imágenes/fer/yo-real/fer4.png
+File7[$e]=$HOME/Imágenes/fer/yo-real/yafer.png
+File8[$e]=$HOME/Imágenes/fer/yo-real/yafer2.png
+File9[$e]=$HOME/GoogleDrive/produccionAudioVisual/EjemplodePlantilla.png
+Name1[$e]=captura_20261015_152022.png
+Name10[$e]=Plantilla.png
+Name2[$e]=IMG_20231106_175849.jpg
+Name3[$e]=IMG_20231106_180013.jpg
+Name4[$e]=archivo pegado.png
+Name5[$e]=fer.png
+Name6[$e]=fer4.png
+Name7[$e]=yafer.png
+Name8[$e]=yafer2.png
+Name9[$e]=EjemplodePlantilla.png
 
 [SideBar]
 InformationSplitterSizes=219,256
