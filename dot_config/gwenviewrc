@@ -12,26 +12,26 @@ ThumbnailSplitterSizes=764,220
 MenuBar=Disabled
 
 [Recent Files]
-File1[$e]=/mnt/dahua/paola_v/captura_20261015_152022.png
-File10[$e]=$HOME/GoogleDrive/produccionAudioVisual/Plantilla.png
-File2[$e]=/mnt/dahua/paola_v/IMG_20231106_175849.jpg
-File3[$e]=/mnt/dahua/paola_v/IMG_20231106_180013.jpg
-File4[$e]=$HOME/Imágenes/fer/yo-real/archivo pegado.png
-File5[$e]=$HOME/Imágenes/fer/yo-real/fer.png
-File6[$e]=$HOME/Imágenes/fer/yo-real/fer4.png
-File7[$e]=$HOME/Imágenes/fer/yo-real/yafer.png
-File8[$e]=$HOME/Imágenes/fer/yo-real/yafer2.png
-File9[$e]=$HOME/GoogleDrive/produccionAudioVisual/EjemplodePlantilla.png
-Name1[$e]=captura_20261015_152022.png
-Name10[$e]=Plantilla.png
-Name2[$e]=IMG_20231106_175849.jpg
-Name3[$e]=IMG_20231106_180013.jpg
-Name4[$e]=archivo pegado.png
-Name5[$e]=fer.png
-Name6[$e]=fer4.png
-Name7[$e]=yafer.png
-Name8[$e]=yafer2.png
-Name9[$e]=EjemplodePlantilla.png
+File1[$e]=$HOME/Imágenes/fer/yo-real/fer.png
+File10[$e]=$HOME/Vídeos/Descargas/YouTube/curso de adobe audition yt/Apuntes/CURSO DE ADOBE AUDITION/0004.webp
+File2[$e]=$HOME/Imágenes/fer/yo-real/fer4.png
+File3[$e]=$HOME/Imágenes/fer/yo-real/yafer.png
+File4[$e]=$HOME/Imágenes/fer/yo-real/yafer2.png
+File5[$e]=$HOME/GoogleDrive/produccionAudioVisual/EjemplodePlantilla.png
+File6[$e]=$HOME/GoogleDrive/produccionAudioVisual/Plantilla.png
+File7[$e]=$HOME/Vídeos/Descargas/YouTube/curso de adobe audition yt/Apuntes/CURSO DE ADOBE AUDITION/0001.webp
+File8[$e]=$HOME/Vídeos/Descargas/YouTube/curso de adobe audition yt/Apuntes/CURSO DE ADOBE AUDITION/0002.webp
+File9[$e]=$HOME/Vídeos/Descargas/YouTube/curso de adobe audition yt/Apuntes/CURSO DE ADOBE AUDITION/0003.webp
+Name1[$e]=fer.png
+Name10[$e]=0004.webp
+Name2[$e]=fer4.png
+Name3[$e]=yafer.png
+Name4[$e]=yafer2.png
+Name5[$e]=EjemplodePlantilla.png
+Name6[$e]=Plantilla.png
+Name7[$e]=0001.webp
+Name8[$e]=0002.webp
+Name9[$e]=0003.webp
 
 [SideBar]
 InformationSplitterSizes=219,256
